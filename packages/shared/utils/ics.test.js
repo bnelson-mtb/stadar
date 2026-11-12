@@ -19,7 +19,16 @@ test('timed event: starts at the venue-local time and runs two hours', () => {
   assert.ok(lines.includes('SUMMARY:Utah Jazz vs. Denver Nuggets'))
   assert.ok(lines.includes('LOCATION:Delta Center\\, Salt Lake City\\, UT'))
   assert.equal(lines[0], 'BEGIN:VCALENDAR')
-  assert.equal(lines.at(-1), 'END:VCALENDAR')
+  assert.equal(lines.at(-2), 'END:VCALENDAR')
+})
+
+test('every line, including the last, ends with CRLF', () => {
+  for (const event of [base, { ...base, localTime: '19:00:00' }]) {
+    const ics = buildIcsContent(event)
+    assert.ok(ics.endsWith('END:VCALENDAR\r\n'))
+    assert.ok(!ics.endsWith('\r\n\r\n'))
+    assert.equal(ics.split('\r\n').at(-1), '')
+  }
 })
 
 test('timed event crossing midnight ends on the next day', () => {

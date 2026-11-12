@@ -141,5 +141,5 @@ export function buildIcsContent(event, { now = new Date() } = {}) {
     // from starting a new property.
     ...(event.ticketUrl ? [`URL:${String(event.ticketUrl).replace(/\s+/g, '')}`] : []),
     'END:VEVENT', 'END:VCALENDAR',
-  ].map(foldLine).join('\r\n')
+  ].map(line => `${foldLine(line)}\r\n`).join('')
 }
