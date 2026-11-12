@@ -42,6 +42,7 @@ import { buildTicketLinks } from '@stadar/shared/utils/ticketLinks.js'
 
 function downloadIcs(event) {
   const content = buildIcsContent(event)
+  if (!content) return // no usable date, so nothing to add to a calendar
   const blob = new Blob([content], { type: 'text/calendar;charset=utf-8' })
   const url = URL.createObjectURL(blob)
   const a = document.createElement('a')
