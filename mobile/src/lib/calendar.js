@@ -14,6 +14,7 @@ function icsFileName(event) {
 // Web build: download the .ics file, as the web app does.
 function downloadIcs(event) {
   const content = buildIcsContent(event)
+  if (!content) return // no usable date, so nothing to add to a calendar
   const blob = new Blob([content], { type: 'text/calendar;charset=utf-8' })
   const url = URL.createObjectURL(blob)
   const a = globalThis.document.createElement('a')
@@ -27,10 +28,12 @@ function downloadIcs(event) {
 
 // Fallback: hand the .ics file to whatever app the user picks.
 async function shareIcs(event) {
+  const content = buildIcsContent(event)
+  if (!content) return // no usable date, so nothing to add to a calendar
   const file = new File(Paths.cache, icsFileName(event))
   if (file.exists) file.delete()
   file.create()
-  file.write(buildIcsContent(event))
+  file.write(content)
   await Sharing.shareAsync(file.uri, { mimeType: 'text/calendar', UTI: 'public.calendar-event', dialogTitle: 'Add to calendar' })
 }
 
