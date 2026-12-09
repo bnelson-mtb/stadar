@@ -1,7 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AppState } from 'react-native'
 import { AuthContext } from '@stadar/shared/context/AuthContextDef.js'
-import { fetchAuthState, logout as logoutRequest, resolveAuthState } from '@stadar/shared/utils/authApi.js'
+import {
+  deleteAccount as deleteAccountRequest,
+  fetchAuthState,
+  logout as logoutRequest,
+  resolveAuthState,
+} from '@stadar/shared/utils/authApi.js'
 import { flushCollections } from '@stadar/shared/utils/collections.js'
 import { createApiAdapter, createLocalStorageAdapter } from '@stadar/shared/utils/storageAdapter.js'
 import { signInWithBrowser } from './mobileSignIn.js'
@@ -107,6 +112,21 @@ export function AuthProvider({ children }) {
     setSessionExpired(false)
   }, [])
 
+  // As on the web: flush pending edits, delete the account on the server,
+  // then show the app signed out. Resolves true once the account is gone.
+  const deleteAccount = useCallback(async () => {
+    await Promise.race([
+      flushCollections(),
+      new Promise(resolve => setTimeout(resolve, LOGOUT_FLUSH_TIMEOUT_MS)),
+    ])
+    if (!(await deleteAccountRequest())) return false
+    setUser(null)
+    setStatus('anonymous')
+    setVerified(true)
+    setSessionExpired(false)
+    return true
+  }, [])
+
   const storageAdapter = useMemo(
     () => (status === 'authenticated' ? createApiAdapter() : createLocalStorageAdapter()),
     [status],
@@ -118,13 +138,14 @@ export function AuthProvider({ children }) {
       status,
       login,
       logout,
+      deleteAccount,
       storageAdapter,
       handleUnauthorized,
       sessionExpired,
       signInError,
       signingIn,
     }),
-    [user, status, login, logout, storageAdapter, handleUnauthorized, sessionExpired, signInError, signingIn],
+    [user, status, login, logout, deleteAccount, storageAdapter, handleUnauthorized, sessionExpired, signInError, signingIn],
   )
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>

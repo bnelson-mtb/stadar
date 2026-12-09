@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import AuthButton from '../components/AuthButton.jsx'
 import DataUsageDialog from '../components/DataUsageDialog.jsx'
+import DeleteAccountDialog from '../components/DeleteAccountDialog.jsx'
 import TeamLogo from '../components/TeamLogo.jsx'
 import { ArrowRightIcon } from '../components/icons.jsx'
 import useAuth from '@stadar/shared/hooks/useAuth.js'
@@ -9,7 +10,12 @@ import useFavorites from '@stadar/shared/hooks/useFavorites.js'
 import useSavedEvents from '@stadar/shared/hooks/useSavedEvents.js'
 import { getTeamShortName } from '@stadar/shared/utils/eventDisplay.js'
 import {
+  ACCOUNT_DELETED_NOTICE,
   DATA_USAGE_TITLE,
+  DELETE_ACCOUNT_LABEL,
+  DELETE_FAILED_NOTICE,
+  PRIVACY_LINK_LABEL,
+  PRIVACY_PATH,
   PROVIDER_NOTE,
   getAccountNotice,
   getFollowStats,
@@ -17,11 +23,22 @@ import {
 } from '@stadar/shared/copy/profileCopy.js'
 
 export default function ProfilePage() {
-  const { user, status, sessionExpired } = useAuth()
+  const { user, status, sessionExpired, deleteAccount } = useAuth()
   const { favorites } = useFavorites()
   const { savedEvents } = useSavedEvents()
   const [dataDialogOpen, setDataDialogOpen] = useState(false)
+  const [deleteDialogOpen, setDeleteDialogOpen] = useState(false)
+  const [deleting, setDeleting] = useState(false)
+  const [deletion, setDeletion] = useState(null) // null | 'deleted' | 'failed'
   const mainRef = useRef(null)
+
+  async function confirmDelete() {
+    setDeleting(true)
+    const deleted = await deleteAccount()
+    setDeleting(false)
+    setDeleteDialogOpen(false)
+    setDeletion(deleted ? 'deleted' : 'failed')
+  }
 
   // A failed sign-in lands here as /profile?signin=failed. Remember it for
   // this visit, then drop it from the URL so a reload or the next sign-in
@@ -93,6 +110,12 @@ export default function ProfilePage() {
                 {accountNotice && (
                   <p role="status" className="mt-3 text-xs text-rose-400">{accountNotice}</p>
                 )}
+                {!identity.signedIn && deletion === 'deleted' && (
+                  <p role="status" className="mt-3 text-xs text-ink-200">{ACCOUNT_DELETED_NOTICE}</p>
+                )}
+                {identity.signedIn && deletion === 'failed' && (
+                  <p role="status" className="mt-3 text-xs text-rose-400">{DELETE_FAILED_NOTICE}</p>
+                )}
               </>
             )}
           </div>
@@ -105,6 +128,24 @@ export default function ProfilePage() {
             {DATA_USAGE_TITLE}
             <ArrowRightIcon className="h-3.5 w-3.5" strokeWidth={2} />
           </button>
+
+          <div className="mt-1 flex flex-wrap items-center gap-x-5 gap-y-1">
+            <Link
+              to={PRIVACY_PATH}
+              className="rounded-md text-[13px] font-medium text-ink-400 underline-offset-4 transition-colors duration-150 hover:text-radar-300 hover:underline focus:outline-none focus:ring-2 focus:ring-radar-400/60"
+            >
+              {PRIVACY_LINK_LABEL}
+            </Link>
+            {identity.signedIn && (
+              <button
+                type="button"
+                onClick={() => { setDeletion(null); setDeleteDialogOpen(true) }}
+                className="cursor-pointer rounded-md text-[13px] font-medium text-rose-400/90 underline-offset-4 transition-colors duration-150 hover:text-rose-300 hover:underline focus:outline-none focus:ring-2 focus:ring-rose-400/60"
+              >
+                {DELETE_ACCOUNT_LABEL}
+              </button>
+            )}
+          </div>
         </section>
 
         {/* Your Teams: each tile opens that team's page. */}
@@ -147,6 +188,13 @@ export default function ProfilePage() {
         open={dataDialogOpen}
         focusFallbackRef={mainRef}
         onClose={() => setDataDialogOpen(false)}
+      />
+      <DeleteAccountDialog
+        open={deleteDialogOpen}
+        deleting={deleting}
+        focusFallbackRef={mainRef}
+        onCancel={() => setDeleteDialogOpen(false)}
+        onConfirm={confirmDelete}
       />
     </div>
   )

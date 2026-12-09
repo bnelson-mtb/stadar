@@ -3,6 +3,7 @@ import {
   fetchAuthState,
   resolveAuthState,
   logout as logoutRequest,
+  deleteAccount as deleteAccountRequest,
   loginUrl,
 } from '../utils/authApi.js'
 import { flushCollections } from '@stadar/shared/utils/collections.js'
@@ -94,6 +95,22 @@ export function AuthProvider({ children }) {
     setSessionExpired(false)
   }
 
+  // Deletes the account on the server, then shows the tab signed out. Pending
+  // edits are flushed first so none reach the server afterwards and trip the
+  // "you were signed out" notice. Resolves true once the account is gone.
+  async function deleteAccount() {
+    await Promise.race([
+      flushCollections(),
+      new Promise(resolve => setTimeout(resolve, LOGOUT_FLUSH_TIMEOUT_MS)),
+    ])
+    if (!(await deleteAccountRequest())) return false
+    setUser(null)
+    setStatus('anonymous')
+    setVerified(true)
+    setSessionExpired(false)
+    return true
+  }
+
   // Signed-in users read/write through the API; everyone else stays local.
   const storageAdapter = useMemo(
     () => (status === 'authenticated' ? createApiAdapter() : createLocalStorageAdapter()),
@@ -102,7 +119,7 @@ export function AuthProvider({ children }) {
 
   return (
     <AuthContext.Provider
-      value={{ user, status, login, logout, storageAdapter, handleUnauthorized, sessionExpired }}
+      value={{ user, status, login, logout, deleteAccount, storageAdapter, handleUnauthorized, sessionExpired }}
     >
       {children}
     </AuthContext.Provider>
