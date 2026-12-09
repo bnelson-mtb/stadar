@@ -271,7 +271,7 @@ function DiscoverPage() {
     <div className="min-h-screen bg-night-950 text-ink-100">
       <header className="mx-auto flex max-w-xl items-center justify-between gap-3 px-[18px] pb-3 pt-4">
         <div className="flex items-center gap-[9px]">
-          <RadarLogo className="h-[22px] w-[22px] shrink-0" />
+          <RadarLogo className="h-[22px] w-[31px] shrink-0" />
           <h1 className="font-display text-xl uppercase leading-none tracking-[.12em] text-white">Stadar</h1>
         </div>
         <LocationPill stateCode={stateCode} onChange={handleStateChange} />
