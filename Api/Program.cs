@@ -40,8 +40,12 @@ builder.Services.AddCors(options =>
     {
         // Credentials: the client sends the sign-in cookie with /api/me/*
         // requests, which a cross-origin page can only read back when the
-        // policy says so (and only for the origins listed above).
-        policy.WithOrigins(allowedOrigins).AllowAnyHeader().AllowAnyMethod().AllowCredentials();
+        // policy says so (and only for the origins listed above). A "*" entry
+        // can't be combined with credentials (the policy throws on every
+        // request), so it stays credential-less.
+        policy.WithOrigins(allowedOrigins).AllowAnyHeader().AllowAnyMethod();
+        if (!allowedOrigins.Contains("*"))
+            policy.AllowCredentials();
     });
 });
 

@@ -14,7 +14,7 @@ docker run -p 8080:8080 -e Ticketmaster__ApiKey=<your-key> stadar
 | Setting | Required | Notes |
 |---|---|---|
 | `Ticketmaster__ApiKey` | Yes | Ticketmaster Discovery API key. Set as a **secret** env var on the host — never commit it. |
-| `Cors__AllowedOrigins__0`, `__1`, … | No | Only needed if the client is hosted on a different origin than the API. |
+| `Cors__AllowedOrigins__0`, `__1`, … | No | Only needed if the client is hosted on a different origin than the API. Replaces the default (the local dev client, `localhost:5173`). Listed origins may send the session cookie (`Access-Control-Allow-Credentials`), so list only origins you control; a `*` entry allows any origin but without credentials. |
 | `VITE_API_URL` | No | Client **build-time** var. Leave unset for the single-container setup (client uses same-origin requests). |
 | `Gemini__ApiKey` | No | Enables the AI event-classification layer. Unset → the layer is fully inert (pre-LLM behavior). |
 | `Storage__ConnectionString` | No | Persists classifier verdicts to blob `verdicts/verdicts.json` in `stadarstorage`. Without it (but with a Gemini key) verdicts are memory-only. **Also holds the sign-in keys** (container `dataprotection`) when accounts are enabled; see [Staying signed in](#staying-signed-in). |
