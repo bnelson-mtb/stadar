@@ -239,6 +239,28 @@ public static class AccountsStartup
             });
         }).RequireAuthorization();
 
+        // Deletes the signed-in account: the Users row and, through the cascade,
+        // every favorite and saved event. Ends this session. Other devices still
+        // signed in are signed out on their next account request
+        // (RequireExistingUser). Idempotent: an already-deleted account is 204.
+        app.MapDelete("/api/me", async (HttpContext ctx, AppDbContext db) =>
+        {
+            if (CurrentUserId(ctx.User) is { } userId)
+            {
+                var user = await db.Users
+                    .Include(u => u.Favorites)
+                    .Include(u => u.SavedEvents)
+                    .FirstOrDefaultAsync(u => u.Id == userId);
+                if (user is not null)
+                {
+                    db.Users.Remove(user);
+                    await db.SaveChangesAsync();
+                }
+            }
+            await ctx.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+            return Results.NoContent();
+        }).RequireAuthorization();
+
         // Kicks off the Google OAuth challenge. returnUrl is validated so it
         // can't be used as an open redirect after sign-in.
         app.MapGet("/api/auth/login", (string? returnUrl) =>
@@ -277,7 +299,7 @@ public static class AccountsStartup
                 .Select(f => f.TeamName)
                 .ToListAsync();
             return Results.Ok(teams);
-        }).RequireAuthorization();
+        }).RequireAuthorization().AddEndpointFilter(RequireExistingUser);
 
         // Whole-set replace (matches the client adapter's persist(key, wholeValue)).
         app.MapPut("/api/me/favorites", async (
@@ -300,7 +322,7 @@ public static class AccountsStartup
 
             await db.SaveChangesAsync();
             return Results.Ok(deduped);
-        }).RequireAuthorization();
+        }).RequireAuthorization().AddEndpointFilter(RequireExistingUser);
 
         // Current user's saved-event records. SnapshotJson is the client record
         // shape stored verbatim; the server never reads inside it. Auth required.
@@ -314,7 +336,7 @@ public static class AccountsStartup
                 .ToListAsync();
             var records = snapshots.Select(json => JsonSerializer.Deserialize<JsonElement>(json)).ToList();
             return Results.Ok(records);
-        }).RequireAuthorization();
+        }).RequireAuthorization().AddEndpointFilter(RequireExistingUser);
 
         // Whole-set replace. Each record is stored verbatim, keyed by event.id.
         app.MapPut("/api/me/saved", async (
@@ -349,6 +371,25 @@ public static class AccountsStartup
 
             await db.SaveChangesAsync();
             return Results.Ok(stored);
-        }).RequireAuthorization();
+        }).RequireAuthorization().AddEndpointFilter(RequireExistingUser);
+    }
+
+    private static Guid? CurrentUserId(ClaimsPrincipal principal) =>
+        Guid.TryParse(principal.FindFirstValue(ClaimTypes.NameIdentifier), out var id) ? id : null;
+
+    // Account data belongs to a Users row, but a session can outlive its row
+    // (the account was deleted on another device). Answer 401 and end that
+    // session too, so the client's follow-up /api/me sees it signed out.
+    private static async ValueTask<object?> RequireExistingUser(
+        EndpointFilterInvocationContext context, EndpointFilterDelegate next)
+    {
+        var http = context.HttpContext;
+        var db = http.RequestServices.GetRequiredService<AppDbContext>();
+        if (CurrentUserId(http.User) is not { } userId || !await db.Users.AnyAsync(u => u.Id == userId))
+        {
+            await http.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+            return Results.Unauthorized();
+        }
+        return await next(context);
     }
 }
