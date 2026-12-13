@@ -3,16 +3,13 @@
 Status: the app (`mobile/`) has parity with the web client and builds a
 release APK locally. This is the path from here to real users.
 
-## 0. Before testers sign in: deploy the API
+## 0. Before testers sign in: deploy the API (done 2026-12-08)
 
-App sign-in uses new endpoints (`/api/auth/mobile/*`, `Api/Auth/MobileSignIn.cs`).
-They reach production when `feat/mobile-app` (PR #3) is merged after PR #2.
-Until then the app works fully signed out, and Profile says app sign-in
-isn't available. No Google Cloud change is needed: Google still returns to
-the registered `https://stadar.app/api/auth/callback`.
-
-PR #2's own deploy note applies too: `Storage__ConnectionString` must be set
-on the Container App, or sessions (web and app) end on every restart.
+App sign-in uses `/api/auth/mobile/*` (`Api/Auth/MobileSignIn.cs`), live in
+production since PR #3 merged (`GET /api/auth/mobile` answers 204). No Google
+Cloud change was needed: Google still returns to the registered
+`https://stadar.app/api/auth/callback`. `Storage__ConnectionString` is set on
+the Container App, so sessions survive restarts.
 
 ## 1. Testers now: sideloaded APK
 
@@ -56,9 +53,15 @@ keytool -genkeypair -v -storetype PKCS12 -keystore stadar-upload.keystore \
 
 Then either:
 
-- **EAS Build** (recommended): `npx eas-cli build -p android --profile production`
-  with `eas credentials` holding the key (or letting EAS generate it). Needs a
-  free Expo account. Builds in the cloud, no local JDK/NDK.
+- **EAS Build** (recommended). `mobile/eas.json` is in place:
+  - `preview` builds a sideloadable APK for testers, `production` an AAB for Play.
+  - Version codes are managed remotely and auto-incremented per production build.
+
+  One-time setup, from `mobile/`: `npx eas-cli login` (free Expo account), then
+  `npx eas-cli init` (writes the project id into `app.json`; commit that). Then
+  `npx eas-cli build -p android --profile production`. EAS can generate and keep
+  the upload key, in which case the `keytool` step above is unnecessary. Builds
+  run in the cloud, no local JDK/NDK.
 - **Local**: wire the keystore into `android/app/build.gradle` signingConfigs
   through a config plugin and `~/.gradle/gradle.properties` for the
   passwords, and build `./gradlew app:bundleRelease` (AAB for Play).
@@ -72,10 +75,16 @@ Then either:
 4. **Closed test with at least 12 testers for 14 continuous days** before a
    new personal account can apply for production. Start this early: it is
    the longest pole.
-5. Store listing needs: privacy policy URL (the web `/privacy` page is still
-   a follow-up; the Profile data-usage copy is the basis), screenshots,
-   data-safety form (Google name/email when signed in; no location beyond an
-   IP-based region guess via ipapi.co; no tracking).
+5. Store listing needs:
+   - Privacy policy URL: `https://stadar.app/privacy` (text in
+     `packages/shared/copy/privacyCopy.js`).
+   - Account deletion: in the app (Profile → Delete account) and on the web. The
+     data-safety form's deletion link is `https://stadar.app/privacy#delete-account`.
+   - Screenshots, a 512×512 icon and a 1024×500 feature graphic.
+   - Data-safety form: name and email (account management, only when signed in),
+     followed teams and saved events (app functionality), all deletable; no
+     precise location (only an IP-based region guess via ipapi.co); no ads or
+     tracking.
 
 ## 4. Updates
 

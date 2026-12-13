@@ -13,7 +13,6 @@ export const NHL_VENUES = {
     summary: "Ducks home across the 57 from Angel Stadium, an easy-driving Orange County arena with ARTIC train station next door and a big renovation/district build underway around it.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Relaxed OC crowd that spikes for rivals (Kings games are the loud nights)",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -54,7 +53,6 @@ export const NHL_VENUES = {
     summary: "The Shark Tank: a teal fortress near downtown San Jose and Diridon Station, famous for the shark-head player entrance.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Loyal through the rebuild; the chomp and goal horn traditions endure",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -95,7 +93,6 @@ export const NHL_VENUES = {
     summary: "Golden Knights' Strip-side fortress behind New York-New York, with the best pregame show in hockey and a Toshiba Plaza party before every game.",
     bestFor: ["NHL", "boxing", "UFC", "concerts"],
     atmosphere: {
-      vibe: "Production-heavy spectacle that converted a tourist town into a real hockey market",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -136,7 +133,6 @@ export const NHL_VENUES = {
     summary: "Kraken home under the preserved 1962 World's Fair roof at Seattle Center, a carbon-neutral rebuild next to the Space Needle with monorail access.",
     bestFor: ["NHL", "WNBA", "concerts"],
     atmosphere: {
-      vibe: "New-franchise enthusiasm with Pacific Northwest polish; Storm games bring championship history",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -177,7 +173,6 @@ export const NHL_VENUES = {
     summary: "Canucks home downtown next to BC Place: SkyTrain-served, surrounded by the stadium district's towers, and loud when the Canucks are good.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Hockey-mad city energy; the building shakes in playoff springs",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -218,7 +213,6 @@ export const NHL_VENUES = {
     summary: "Oilers home anchoring the Ice District downtown, a modern hockey palace with the Ford Hall gathering space and McDavid-era electricity.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "As hockey-intense as it gets; orange playoff crowds are among the sport's loudest",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -259,7 +253,6 @@ export const NHL_VENUES = {
     summary: "The saddle-roofed Flames barn on the Stampede grounds, the NHL's most distinctive silhouette, living out its final seasons before Scotia Place opens (~2027).",
     bestFor: ["NHL", "concerts", "Stampede events"],
     atmosphere: {
-      vibe: "C of Red loyalty in an old-school loud building",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -300,7 +293,6 @@ export const NHL_VENUES = {
     summary: "Jets home in downtown Winnipeg, the NHL's smallest building, which makes the whiteout playoff crowds feel like standing inside a jet engine.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Small building, maximum noise; the whiteout is a league-wide legend",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -341,7 +333,6 @@ export const NHL_VENUES = {
     summary: "Wild home in downtown St. Paul (renamed from Xcel Energy Center in September 2025), long regarded as one of the best pure hockey buildings in the NHL.",
     bestFor: ["NHL", "high school hockey (state tournament)", "concerts"],
     atmosphere: {
-      vibe: "State-of-Hockey reverence: knowledgeable, loud, and green-clad",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -382,7 +373,6 @@ export const NHL_VENUES = {
     summary: "Blues home in downtown St. Louis near Union Station, with organ-led hockey tradition and the Stanley Cup banner they waited 52 years for.",
     bestFor: ["NHL", "college basketball", "concerts"],
     atmosphere: {
-      vibe: "Blue-collar hockey town warmth; 'Gloria' nostalgia runs deep",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -423,7 +413,6 @@ export const NHL_VENUES = {
     summary: "Predators home directly on Lower Broadway, the only NHL rink where the pregame is 30 honky-tonks within 500 feet and the in-game country acts play the Zamboni breaks.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Party-loud smashville: catfish throws, standing-cheering culture, and country music between whistles",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -464,7 +453,6 @@ export const NHL_VENUES = {
     summary: "Blue Jackets home anchoring the Arena District, with cannon blasts after goals and a purpose-built entertainment neighborhood around it.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Underdog-market enthusiasm; the cannon culture is beloved and deafening",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -505,7 +493,6 @@ export const NHL_VENUES = {
     summary: "Penguins home uptown, a short walk from downtown Pittsburgh: a modern barn with sellout streak history and a devoted black-and-gold crowd.",
     bestFor: ["NHL", "college basketball", "concerts"],
     atmosphere: {
-      vibe: "Hockey-first city intensity carried from the Crosby era forward",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -546,7 +533,6 @@ export const NHL_VENUES = {
     summary: "Devils home ('The Rock') in downtown Newark, one stop from Manhattan on multiple rail lines and far easier than any NYC arena logistics.",
     bestFor: ["NHL", "college basketball", "concerts"],
     atmosphere: {
-      vibe: "Underrated-loud Devils crowd with a young-core buzz",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -587,7 +573,6 @@ export const NHL_VENUES = {
     summary: "Islanders home at Belmont Park (opened 2021), a retro-styled hockey barn built to end the team's arena odyssey, with its own LIRR station.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Long Island loyalty transplanted intact; the 'Yes! Yes! Yes!' chants survived the move",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -628,7 +613,6 @@ export const NHL_VENUES = {
     summary: "Sabres home at the foot of Main Street downtown, next to the Canalside waterfront district, where a loyal hockey town is waiting out a long rebuild.",
     bestFor: ["NHL", "college basketball (NCAA rounds)", "concerts"],
     atmosphere: {
-      vibe: "Patient, hockey-literate crowd that erupts when given reason",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -669,7 +653,6 @@ export const NHL_VENUES = {
     summary: "The largest and loudest building in hockey: the Canadiens' cathedral downtown, where 21,000 bilingual die-hards make regular-season games feel like playoffs.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "The standard against which NHL atmosphere is measured, anthem to final horn",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -710,7 +693,6 @@ export const NHL_VENUES = {
     summary: "Senators home in suburban Kanata, 25km west of downtown Ottawa, a commuter arena the franchise plans to eventually replace with a downtown LeBreton Flats build.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Loud when the Sens contend; the young core has re-energized the barn",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -751,7 +733,6 @@ export const NHL_VENUES = {
     summary: "Hurricanes home (renamed from PNC Arena in 2024) shared with NC State basketball, the loudest house in the South when the Caniacs storm playoff surges, with a big tailgating culture rare for the NHL.",
     bestFor: ["NHL", "college basketball", "concerts"],
     atmosphere: {
-      vibe: "Tailgate-fueled and deafening for playoffs; NC State games bring their own red-clad noise",
       noiseLevel: "Very high (playoffs) / High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -792,7 +773,6 @@ export const NHL_VENUES = {
     summary: "Panthers home on the edge of the Everglades in Sunrise, where a back-to-back Cup-winning team turned a sleepy suburban barn into a real hockey destination.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Cup-era loud with rat-throwing tradition revived, a transformed fanbase",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -833,7 +813,6 @@ export const NHL_VENUES = {
     summary: "Lightning home in Tampa's Channelside district (renamed from Amalie Arena in 2025), with Tesla-coil goal effects, a Cup-hardened crowd, and the Riverwalk at the doors.",
     bestFor: ["NHL", "concerts"],
     atmosphere: {
-      vibe: "Championship-tested loud; Tampa turned into a legitimate hockey town",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"

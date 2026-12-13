@@ -47,6 +47,17 @@ export async function resolveAuthState({
   }
 }
 
+// Permanently deletes the signed-in account and everything stored with it,
+// and ends the session. True only when the server confirmed the deletion.
+export async function deleteAccount(fetchImpl = fetch) {
+  try {
+    const res = await fetchImpl(`${getApiBase()}/api/me`, { method: 'DELETE', credentials: 'include' })
+    return res.ok
+  } catch {
+    return false
+  }
+}
+
 export async function logout(fetchImpl = fetch) {
   try {
     await fetchImpl(`${getApiBase()}/api/auth/logout`, { method: 'POST', credentials: 'include' })

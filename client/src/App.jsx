@@ -6,6 +6,7 @@ import SavedPage from './pages/SavedPage.jsx'
 import ProfilePage from './pages/ProfilePage.jsx'
 import TeamsPage from './pages/TeamsPage.jsx'
 import TeamSavedPage from './pages/TeamSavedPage.jsx'
+import PrivacyPage from './pages/PrivacyPage.jsx'
 import ImportPrompt from './components/ImportPrompt.jsx'
 
 function AppLayout() {
@@ -37,6 +38,7 @@ function App() {
       </Route>
       <Route path="/saved/team/:teamName" element={<TeamSavedPage />} />
       <Route path="/event/:id" element={<EventDetailRoute />} />
+      <Route path="/privacy" element={<PrivacyPage />} />
     </Routes>
   )
 }

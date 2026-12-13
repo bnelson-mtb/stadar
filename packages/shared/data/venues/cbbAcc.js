@@ -12,7 +12,6 @@ export const CBB_ACC_VENUES = {
     summary: "Boston College's 8,600-seat arena, a shared hockey/basketball building on a leafy campus, T-accessible and intimate when the Eagles draw a marquee ACC visitor.",
     bestFor: ["college basketball", "college hockey"],
     atmosphere: {
-      vibe: "Quiet for cupcakes, loud for Duke/UNC; hockey nights are the rowdier draw",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -53,7 +52,6 @@ export const CBB_ACC_VENUES = {
     summary: "California's 11,800-seat arena, a renovated historic gym in the Berkeley hills where the Bench student section supplies the noise for Golden Bear hoops.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Bay Area mellow with bursts of energy for ranked ACC visitors",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -94,7 +92,6 @@ export const CBB_ACC_VENUES = {
     summary: "Clemson's renovated 9,000-seat coliseum: orange-clad and increasingly loud as the Tigers' basketball program rose to ACC contention.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Rising-program energy; loud for Duke, UNC, and marquee ACC nights",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -135,7 +132,6 @@ export const CBB_ACC_VENUES = {
     summary: "The most famous small arena in sports: Duke's 9,300-seat 1940 Gothic gym where the Cameron Crazies press against the court and the volume is physically overwhelming.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The gold standard for intimate intensity. The Crazies are inches from the action; nothing in the sport is louder per square foot",
       noiseLevel: "Very high (deafening at close range)",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -176,7 +172,6 @@ export const CBB_ACC_VENUES = {
     summary: "Florida State's 12,000-seat downtown arena, a civic-center building shared with the city that fills for Seminole hoops against ACC contenders.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Garnet-and-gold energy on marquee nights; a football-first school's hoops home",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -217,7 +212,6 @@ export const CBB_ACC_VENUES = {
     summary: "Georgia Tech's renovated 8,600-seat arena in Midtown Atlanta, a modern, intimate building (once 'The Thrillerdome') that's MARTA-accessible in the heart of the city.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Urban-campus intimate; loud for Duke, UNC, and marquee ACC visits",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -258,7 +252,6 @@ export const CBB_ACC_VENUES = {
     summary: "Louisville's 22,000-seat downtown arena, one of the largest and best on-campus-adjacent buildings in college basketball, on the Ohio River waterfront.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Big-city arena energy; Cardinal red fills it for marquee ACC and rivalry games",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -299,7 +292,6 @@ export const CBB_ACC_VENUES = {
     summary: "Miami's 8,000-seat on-campus arena, an intimate building that filled and buzzed during the Hurricanes' Final Four era.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Laid-back Miami energy that spikes for Duke/UNC and NCAA-run seasons",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -340,7 +332,6 @@ export const CBB_ACC_VENUES = {
     summary: "The Dean Dome: North Carolina's 21,000-seat shrine to Tar Heel basketball, its rafters heavy with retired jerseys and national-title banners.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Reverent and enormous; quieter than Cameron by design, but electric for Duke and marquee games",
       noiseLevel: "High (very high for Duke)",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -381,7 +372,6 @@ export const CBB_ACC_VENUES = {
     summary: "Notre Dame's 9,100-seat arena inside the Joyce Center, a renovated, intimate building where the Irish (a full ACC member in basketball) host the conference's blue-bloods.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Loud and close for marquee ACC visits; Notre Dame tradition throughout",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -422,7 +412,6 @@ export const CBB_ACC_VENUES = {
     summary: "Pitt's 12,500-seat arena atop Cardiac Hill. 'The Pete' and the Oakland Zoo student section made it one of the Big East/ACC's toughest home courts in its heyday.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The Oakland Zoo brings loud, organized intensity; Pitt protects home court hard",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -463,7 +452,6 @@ export const CBB_ACC_VENUES = {
     summary: "SMU's renovated 7,000-seat coliseum in affluent Park Cities, an intimate, modernized building energized by the Mustangs' ACC arrival.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Intimate and upscale; loud for marquee ACC visitors as SMU builds its profile",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -504,7 +492,6 @@ export const CBB_ACC_VENUES = {
     summary: "Stanford's 7,300-seat arena, an intimate, historically springy-floored gym on the Farm, home to the Cardinal men and a storied women's program.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Tech-campus calm that livens for the women's powerhouse and marquee ACC visits",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -545,7 +532,6 @@ export const CBB_ACC_VENUES = {
     summary: "Virginia's 14,600-seat arena, a modern, comfortable building where the Cavaliers' grind-it-out defense turned home games into tense, loud affairs during their title run.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Orange-and-blue tension; the low-scoring style makes late possessions deafening",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -586,7 +572,6 @@ export const CBB_ACC_VENUES = {
     summary: "Virginia Tech's 9,300-seat coliseum, an old-school Hokie basketball barn in the Blue Ridge that gets loud when the maroon-and-orange crowd is fired up.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Old-arena intimacy; loud for Duke, UNC, and the UVA rivalry",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -627,7 +612,6 @@ export const CBB_ACC_VENUES = {
     summary: "Wake Forest's 14,600-seat coliseum, an off-campus civic building where the Demon Deacons host ACC blue-bloods and Tim Duncan's jersey hangs in the rafters.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Black-and-gold energy on marquee nights; a civic-arena setting",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"

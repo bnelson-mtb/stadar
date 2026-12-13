@@ -2,6 +2,8 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {
   DATA_USAGE_SECTIONS,
+  DELETE_ACCOUNT_CONFIRM,
+  DELETE_ACCOUNT_LABEL,
   GITHUB_URL,
   SIGN_IN_PITCH,
   getAccountNotice,
@@ -77,6 +79,17 @@ test('data usage disclosure names the third party that sees the user IP', () => 
 test('data usage disclosure states that passwords are never collected', () => {
   const combined = DATA_USAGE_SECTIONS.map(s => s.body).join(' ')
   assert.match(combined, /password/i)
+})
+
+test('data usage disclosure explains how to delete the account', () => {
+  const section = DATA_USAGE_SECTIONS.find(s => s.heading === 'Deleting your account')
+  assert.ok(section)
+  assert.ok(section.body.includes(DELETE_ACCOUNT_LABEL), 'it names the real button')
+})
+
+test('the delete confirmation says what is lost and that it is permanent', () => {
+  assert.match(DELETE_ACCOUNT_CONFIRM.body, /saved events/)
+  assert.match(DELETE_ACCOUNT_CONFIRM.body, /cannot be undone/)
 })
 
 test('github url points at the public repository', () => {

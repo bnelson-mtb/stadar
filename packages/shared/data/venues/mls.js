@@ -14,7 +14,6 @@ export const MLS_VENUES = {
     summary: "Real Salt Lake's home in Sandy with Wasatch Mountains rising behind the south end is one of MLS's original soccer-specific stadiums and still one of its best-set.",
     bestFor: ["MLS", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "Believe-chanting RSL faithful; La Barra Real and the supporters' end keep it loud",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -55,7 +54,6 @@ export const MLS_VENUES = {
     summary: "Austin FC's verde-and-black fortress in North Austin, sold out since day one, with the Violet Crown supporters setting one of MLS's best atmospheres.",
     bestFor: ["MLS", "international soccer"],
     atmosphere: {
-      vibe: "Full-throated from kickoff; Austin treats this as the city's team in a pro-sports-scarce town",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy covers most seats)"
@@ -96,7 +94,6 @@ export const MLS_VENUES = {
     summary: "FC Cincinnati's steep-banked West End cauldron: a canopy that traps noise, The Bailey's smoke-and-drums, and among the best soccer atmospheres in the country.",
     bestFor: ["MLS", "international soccer"],
     atmosphere: {
-      vibe: "Bundesliga-styled intensity; The Bailey's standing wall drives 90 minutes of noise",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over all seats)"
@@ -137,7 +134,6 @@ export const MLS_VENUES = {
     summary: "Colorado Rapids' home northeast of Denver, an early-generation soccer-specific stadium surrounded by fields, with mountain views and a low-key crowd.",
     bestFor: ["MLS"],
     atmosphere: {
-      vibe: "Mellow by MLS standards; Centennial 38 supporters carry the noise",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -178,7 +174,6 @@ export const MLS_VENUES = {
     summary: "Columbus Crew's Astor Park home (2021). The club that saved itself built one of MLS's best modern grounds, with the Nordecke supporters' corner in full voice.",
     bestFor: ["MLS", "international soccer"],
     atmosphere: {
-      vibe: "Save-the-Crew energy institutionalized; the Nordecke is among MLS's loudest corners",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -219,7 +214,6 @@ export const MLS_VENUES = {
     summary: "FC Dallas's Frisco home, mid-renovation to modernize the 2005-vintage ground, which also hosts the National Soccer Hall of Fame behind the south goal.",
     bestFor: ["MLS", "college football (Frisco Bowl)", "international soccer"],
     atmosphere: {
-      vibe: "Family-suburban with pockets of supporter noise; heat defines the calendar",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -260,7 +254,6 @@ export const MLS_VENUES = {
     summary: "D.C. United's Buzzard Point home near Nationals Park, a compact urban ground with the Screaming Eagles' end and the Anacostia waterfront developing around it.",
     bestFor: ["MLS", "NWSL"],
     atmosphere: {
-      vibe: "District-diverse crowd; supporters' end keeps old RFK traditions alive",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -301,7 +294,6 @@ export const MLS_VENUES = {
     summary: "Houston Dynamo's orange-clad EaDo ground east of downtown: compact, loud when full, and part of the East Downtown bar district's rise.",
     bestFor: ["MLS", "NWSL", "college football"],
     atmosphere: {
-      vibe: "El Batallón and Latino soccer culture give it real derby-night bite",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over most seats)"
@@ -342,7 +334,6 @@ export const MLS_VENUES = {
     summary: "Inter Miami's brand-new home at Miami Freedom Park (opened April 2026), a 26,700-seat ground by the airport anchoring a 131-acre park/retail district, built for the Messi era and beyond.",
     bestFor: ["MLS", "international soccer"],
     atmosphere: {
-      vibe: "Global-event glamour; the Messi effect makes every match a destination fixture",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -383,7 +374,6 @@ export const MLS_VENUES = {
     summary: "LA Galaxy's veteran Carson ground on the CSU Dominguez Hills campus, MLS's flagship stadium of the 2000s, still a great sightline venue with SoCal weather.",
     bestFor: ["MLS", "international soccer", "rugby"],
     atmosphere: {
-      vibe: "Galaxy tradition (the league's old money) with the Riot Squad and Victoria Block supplying edge",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -424,7 +414,6 @@ export const MLS_VENUES = {
     summary: "LAFC's black-and-gold Exposition Park fortress: the 3252 supporters' wall, a design-forward bowl, and the loudest sustained soccer atmosphere on the West Coast.",
     bestFor: ["MLS", "NWSL", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "The 3252's drum-and-flag wall never sits, never stops: a top-2 MLS atmosphere",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -465,7 +454,6 @@ export const MLS_VENUES = {
     summary: "Minnesota United's shimmering wing-clad ground in the Midway, with the Wonderwall supporters' end and a stainless-mesh facade that glows on match nights.",
     bestFor: ["MLS", "international soccer"],
     atmosphere: {
-      vibe: "The Wonderwall's post-win Oasis singalong is one of MLS's best traditions",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over all seats)"
@@ -506,7 +494,6 @@ export const MLS_VENUES = {
     summary: "CF Montréal's home next to the Olympic Stadium, a European-feeling ground with bilingual chants and Ultras Montréal driving the east end.",
     bestFor: ["MLS", "international soccer"],
     atmosphere: {
-      vibe: "French-inflected ultra culture: flags, flares (occasionally), and continental songcraft",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -547,7 +534,6 @@ export const MLS_VENUES = {
     summary: "The largest soccer-specific stadium in the US (30,000) at the Fairgrounds, with Nashville SC's gold wall and The Backline supporters giving it real voice.",
     bestFor: ["MLS", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "Big-bowl soccer with honky-tonk energy imported from Broadway",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over most seats)"
@@ -588,7 +574,6 @@ export const MLS_VENUES = {
     summary: "The Red Bulls' Harrison ground (renamed from Red Bull Arena in 2025), still one of America's best pure soccer venues, one PATH stop from Newark and 20 minutes from Manhattan.",
     bestFor: ["MLS", "NWSL", "international soccer"],
     atmosphere: {
-      vibe: "South Ward loyalists in a European-style shed; Gotham FC matches add NWSL star power",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over all seats)"
@@ -629,7 +614,6 @@ export const MLS_VENUES = {
     summary: "Orlando City's purple Parramore ground downtown, with The Wall's standing end, Pride matches, and one of MLS's better urban-stadium settings.",
     bestFor: ["MLS", "NWSL", "international soccer"],
     atmosphere: {
-      vibe: "Purple smoke and Latin-inflected supporter culture; Pride crowds add NWSL heat",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over most seats)"
@@ -670,7 +654,6 @@ export const MLS_VENUES = {
     summary: "Philadelphia Union's riverside ground under the Commodore Barry Bridge, with the Sons of Ben's River End and Delaware River sunsets, 30 minutes south of Philly.",
     bestFor: ["MLS"],
     atmosphere: {
-      vibe: "Sons of Ben bring Philly edge to a scenic riverside bowl",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -711,7 +694,6 @@ export const MLS_VENUES = {
     summary: "A 1926 ground rebuilt into America's best soccer venue, with the Timbers Army's north end, log slabs for goals, and a downtown Portland location with MAX at the door.",
     bestFor: ["MLS", "NWSL"],
     atmosphere: {
-      vibe: "The Timbers Army is the American gold standard: 90 minutes of coordinated noise; Thorns crowds are the NWSL's benchmark",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (covered on most sides)"
@@ -752,7 +734,6 @@ export const MLS_VENUES = {
     summary: "San Diego FC's home (and SDSU football's) in Mission Valley, a 2022-built 35k stadium with trolley access and the expansion club's instant sellout culture.",
     bestFor: ["MLS", "college football", "NWSL", "rugby"],
     atmosphere: {
-      vibe: "New-club enthusiasm meets San Diego chill; Aztecs Saturdays bring the college edge",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -793,7 +774,6 @@ export const MLS_VENUES = {
     summary: "San Jose Earthquakes' compact ground by the airport, with Europe's steep-stand feel, the giant outdoor bar behind the north goal, and Quakes history running back to the NASL.",
     bestFor: ["MLS", "NWSL", "international soccer"],
     atmosphere: {
-      vibe: "Intimate and steep; the 1906 Ultras bring noise disproportionate to capacity",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -834,7 +814,6 @@ export const MLS_VENUES = {
     summary: "Sporting KC's Village West ground, the 2011 stadium that set MLS's modern standard, with the Cauldron's noise and the Legends district around it.",
     bestFor: ["MLS", "international soccer"],
     atmosphere: {
-      vibe: "The Cauldron's sustained noise in a compact, canopy-topped bowl, a soccer-first city block",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over most seats)"
@@ -875,7 +854,6 @@ export const MLS_VENUES = {
     summary: "St. Louis City SC's downtown-west ground (renamed from CityPark in 2024), with a sunken pitch, curated local-only food program, and a fanbase that sold the place out from day one.",
     bestFor: ["MLS"],
     atmosphere: {
-      vibe: "Soccer-heritage city finally given its team; the CITY Faithful end never sits",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over most seats)"
@@ -916,7 +894,6 @@ export const MLS_VENUES = {
     summary: "Toronto FC's lakeside ground at Exhibition Place, with the south end's flag-waving culture, Lake Ontario behind, and a 2026 World Cup host venue.",
     bestFor: ["MLS", "international soccer", "CFL"],
     atmosphere: {
-      vibe: "TFC's supporters set MLS's early standard and are still loud, banner-heavy, and bilingual in song",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (partial roof over sides)"
@@ -957,7 +934,6 @@ export const MLS_VENUES = {
     summary: "Whitecaps home downtown under the world's largest cable-supported retractable roof, a 2026 World Cup host with SkyTrain at the door and mountains out every gate.",
     bestFor: ["MLS", "international soccer", "CFL", "concerts"],
     atmosphere: {
-      vibe: "Big-building soccer; the Southsiders concentrate the noise, and internationals fill it properly",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof"

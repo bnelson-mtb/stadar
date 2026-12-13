@@ -10,7 +10,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Utah's 15,000-seat domed arena on the upper campus, a striking circular building with mountain views from the lots, home to Ute basketball and championship gymnastics (the Red Rocks).",
     bestFor: ["college basketball", "college gymnastics"],
     atmosphere: {
-      vibe: "Loud on marquee nights; Red Rocks gymnastics meets are among the biggest crowds in the sport",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -51,7 +50,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "BYU's cavernous 17,500-seat arena, one of the larger on-campus basketball venues in the country, with the ROC student section and a Wasatch backdrop out the doors.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Big and loud on marquee nights; the ROC drives a devoted, family-heavy crowd",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -92,7 +90,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Arizona's 14,600-seat fortress. The Zona Zoo student section and a proud basketball tradition make McKale one of the toughest home courts in the West.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Desert basketball devotion: loud, red, and hostile to ranked visitors",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -133,7 +130,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Arizona State's 14,000-seat arena (renamed from Wells Fargo Arena). The '942 Crew' student section and the Curtain of Distraction give ASU hoops a quirky, loud edge.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The Curtain of Distraction (behind the visitor's free-throw line) is nationally famous; 942 Crew energy",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -174,7 +170,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Baylor's new 7,000-seat riverfront arena (opened 2024), an intimate downtown-Waco building on the Brazos that replaced the isolated Ferrell Center for the national-champion Bears.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "New-building intimacy: small, loud, and a big upgrade in atmosphere over the old barn",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -215,7 +210,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Cincinnati's renovated 12,000-seat on-campus arena, a gritty basketball tradition (the Bearcats) with a loud student section and a Big 12-era profile boost.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Blue-collar Bearcat basketball intensity; loud for the Crosstown Shootout and ranked visits",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -256,7 +250,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Colorado's 11,000-seat arena in the shadow of the Flatirons, a renovated bowl where the C-Unit student section brings altitude-fueled noise.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Boulder-eclectic energy; loud for ranked Big 12 visitors",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -297,7 +290,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Houston's 7,100-seat renovated arena: small, ferociously loud, and home to one of the best programs in the country under Kelvin Sampson.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Tiny and thunderous, a top-tier home court for a national-title-contending program",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -338,7 +330,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Iowa State's 14,400-seat coliseum, where 'Hilton Magic' is real: the Cyclone Alley student section and a rabid fanbase make it one of the loudest arenas in America.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Hilton Magic, a genuine top-5 national home-court atmosphere; cardinal-and-gold delirium",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -379,7 +370,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "The most sacred building in college basketball: Kansas's 16,300-seat cathedral where 'Pay Heed, All Who Enter: Beware of the Phog' hangs over a fanbase that invented the sport's rulebook.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The gold standard; the Rock Chalk Chant and the pregame roar are unmatched anywhere in the sport",
       noiseLevel: "Very high (the loudest, by many measures)",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -420,7 +410,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Kansas State's 12,500-seat arena, where 'The Octagon of Doom' gets loud enough to give the Wildcats one of the Big 12's better home-court edges, especially against Kansas.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Purple-clad and rowdy; the Octagon of Doom nickname is earned on Sunflower Showdown nights",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -461,7 +450,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Oklahoma State's 13,600-seat classic, 'The Rowdiest Arena in the Country,' a wrestling-and-basketball shrine with historic bones and a devoted orange crowd.",
     bestFor: ["college basketball", "college wrestling"],
     atmosphere: {
-      vibe: "Old-school loud; the wrestling heritage and hoops tradition run deep",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -502,7 +490,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "TCU's renovated 8,500-seat arena, an intimate, modernized building where the Frogs pull off memorable upsets in Fort Worth's pleasant campus neighborhood.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Purple-clad and intimate; loud for ranked Big 12 visitors",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -543,7 +530,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "Texas Tech's 15,000-seat arena. The raucous student section and West Texas basketball passion make it a genuinely tough Big 12 road environment.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Guns-up loud; Red Raider hoops fervor rivals the football crowd on big nights",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -584,7 +570,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "UCF's 10,000-seat on-campus arena, a modern building on America's largest campus, energized by the Knights' Big 12 arrival.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Young, growing crowd; loud for ranked Big 12 visitors",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -625,7 +610,6 @@ export const CBB_BIG_12_VENUES = {
     summary: "West Virginia's 14,000-seat circular coliseum, a 1970 concrete drum where the Mountaineer faithful bring Appalachian intensity to Big 12 hoops.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Gold-and-blue loud; the round design and passionate crowd make it a tough road trip",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"

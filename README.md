@@ -17,7 +17,7 @@ A discovery-first web app backed by live Ticketmaster data, an AI event-classifi
 
 ## Screenshots
 
-![Stadar mobile app screens showing Discover, event details, Saved, and a team page](docs/screenshots/stadar-app-overview.jpg)
+![Stadar: the stadium-radar logo beside the Discover, Saved and Teams screens](docs/screenshots/stadar-app-overview.jpg)
 
 ## Features
 

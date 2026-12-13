@@ -13,6 +13,23 @@ export const PROVIDER_NOTE = 'Stadar currently supports Google sign-in only.'
 
 export const DATA_USAGE_TITLE = 'How my data is used'
 
+// The privacy policy lives on the web app (the Play listing links to it too).
+// The app opens PRIVACY_URL in the browser; the web app routes PRIVACY_PATH.
+export const PRIVACY_PATH = '/privacy'
+export const PRIVACY_URL = 'https://stadar.app/privacy'
+export const PRIVACY_LINK_LABEL = 'Privacy policy'
+
+// Deleting the account (Google Play requires an in-app way to do it).
+export const DELETE_ACCOUNT_LABEL = 'Delete account'
+export const DELETE_ACCOUNT_CONFIRM = {
+  title: 'Delete your account?',
+  body: 'This permanently deletes your Stadar account: your name, email, followed teams, saved events and notes. It cannot be undone.',
+  confirm: 'Delete account',
+  cancel: 'Cancel',
+}
+export const ACCOUNT_DELETED_NOTICE = 'Your account and everything stored with it were deleted.'
+export const DELETE_FAILED_NOTICE = "Your account couldn't be deleted. Check your connection and try again."
+
 // One-line notice under the account card when sign-in did not go as expected.
 // A failed attempt is the more recent event, so it wins over an expired session.
 export function getAccountNotice({ signedIn, signInFailed, sessionExpired }) {
@@ -79,6 +96,10 @@ export const DATA_USAGE_SECTIONS = [
   {
     heading: 'Finding events near you',
     body: 'To pick a starting state, Stadar asks the third-party service ipapi.co to estimate your region from your IP address. You can change the state at any time on the Discover page.',
+  },
+  {
+    heading: 'Deleting your account',
+    body: 'Signed in, open Profile and choose “Delete account”. Your name, email, followed teams and saved events are removed from Stadar’s servers right away.',
   },
   {
     heading: 'What Stadar never collects',

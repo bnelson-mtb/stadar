@@ -8,8 +8,14 @@ import useFavorites from '@stadar/shared/hooks/useFavorites.js'
 import useSavedEvents from '@stadar/shared/hooks/useSavedEvents.js'
 import { getAuthButtonCopy } from '@stadar/shared/copy/authButtonCopy.js'
 import {
+  ACCOUNT_DELETED_NOTICE,
   DATA_USAGE_TITLE,
+  DELETE_ACCOUNT_CONFIRM,
+  DELETE_ACCOUNT_LABEL,
+  DELETE_FAILED_NOTICE,
   GITHUB_URL,
+  PRIVACY_LINK_LABEL,
+  PRIVACY_URL,
   PROVIDER_NOTE,
   getAccountNotice,
   getFollowStats,
@@ -99,12 +105,52 @@ function DataUsageDialog({ open, onClose }) {
   )
 }
 
+function DeleteAccountDialog({ open, deleting, onCancel, onConfirm }) {
+  return (
+    <Dialog open={open} onClose={deleting ? () => {} : onCancel} className="p-6">
+      <Txt accessibilityRole="header" className="font-display text-[22px] uppercase leading-[26px] text-white">
+        {DELETE_ACCOUNT_CONFIRM.title}
+      </Txt>
+      <Txt className="mt-3 text-sm leading-[22px] text-ink-400">{DELETE_ACCOUNT_CONFIRM.body}</Txt>
+      <View className="mt-6 flex-row justify-end gap-3">
+        <Button
+          variant="ghost"
+          label={DELETE_ACCOUNT_CONFIRM.cancel}
+          onPress={onCancel}
+          disabled={deleting}
+          className="h-11"
+          boxClassName="rounded-xl px-4"
+        />
+        <Button
+          variant="danger"
+          label={deleting ? 'Deleting…' : DELETE_ACCOUNT_CONFIRM.confirm}
+          onPress={onConfirm}
+          disabled={deleting}
+          className="h-11"
+          boxClassName="rounded-xl px-4"
+        />
+      </View>
+    </Dialog>
+  )
+}
+
 export default function ProfileScreen() {
   const insets = useSafeAreaInsets()
-  const { user, status, sessionExpired, signInError } = useAuth()
+  const { user, status, sessionExpired, signInError, deleteAccount } = useAuth()
   const { favorites } = useFavorites()
   const { savedEvents } = useSavedEvents()
   const [dataDialogOpen, setDataDialogOpen] = useState(false)
+  const [deleteDialogOpen, setDeleteDialogOpen] = useState(false)
+  const [deleting, setDeleting] = useState(false)
+  const [deletion, setDeletion] = useState(null) // null | 'deleted' | 'failed'
+
+  async function confirmDelete() {
+    setDeleting(true)
+    const deleted = await deleteAccount()
+    setDeleting(false)
+    setDeleteDialogOpen(false)
+    setDeletion(deleted ? 'deleted' : 'failed')
+  }
 
   const identity = getProfileIdentity(status, user)
   const accountNotice = signInError === 'unavailable'
@@ -152,6 +198,12 @@ export default function ProfileScreen() {
                 {accountNotice ? (
                   <Txt accessibilityLiveRegion="polite" className="mt-3 text-xs text-rose-400">{accountNotice}</Txt>
                 ) : null}
+                {!identity.signedIn && deletion === 'deleted' ? (
+                  <Txt accessibilityLiveRegion="polite" className="mt-3 text-xs text-ink-200">{ACCOUNT_DELETED_NOTICE}</Txt>
+                ) : null}
+                {identity.signedIn && deletion === 'failed' ? (
+                  <Txt accessibilityLiveRegion="polite" className="mt-3 text-xs text-rose-400">{DELETE_FAILED_NOTICE}</Txt>
+                ) : null}
               </>
             )}
           </View>
@@ -164,6 +216,24 @@ export default function ProfileScreen() {
             <Txt className="font-sans-medium text-[13px] text-ink-400">{DATA_USAGE_TITLE}</Txt>
             <ArrowRightIcon size={14} strokeWidth={2} color={colors.ink[400]} />
           </Pressable>
+
+          <View className="flex-row flex-wrap items-center gap-x-5">
+            <Pressable onPress={() => openWebPage(PRIVACY_URL)} accessibilityRole="link" className="py-1">
+              <Txt className="font-sans-medium text-[13px] text-ink-400">{PRIVACY_LINK_LABEL}</Txt>
+            </Pressable>
+            {identity.signedIn ? (
+              <Pressable
+                onPress={() => {
+                  setDeletion(null)
+                  setDeleteDialogOpen(true)
+                }}
+                accessibilityRole="button"
+                className="py-1"
+              >
+                <Txt className="font-sans-medium text-[13px] text-rose-400">{DELETE_ACCOUNT_LABEL}</Txt>
+              </Pressable>
+            ) : null}
+          </View>
         </View>
 
         <View>
@@ -200,6 +270,12 @@ export default function ProfileScreen() {
       </ScrollView>
 
       <DataUsageDialog open={dataDialogOpen} onClose={() => setDataDialogOpen(false)} />
+      <DeleteAccountDialog
+        open={deleteDialogOpen}
+        deleting={deleting}
+        onCancel={() => setDeleteDialogOpen(false)}
+        onConfirm={confirmDelete}
+      />
     </View>
   )
 }

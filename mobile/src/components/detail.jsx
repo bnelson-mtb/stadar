@@ -212,7 +212,7 @@ function venueReviewStamp(confidence) {
   return `${prefix} on ${confidence.lastReviewed}`
 }
 
-// The venue deep dive: summary, vibe, chips, four knowledge blocks, links.
+// The venue deep dive: summary, chips, four knowledge blocks, links.
 export function VenueKnowledgeCard({ venue }) {
   if (!venue) return null
   const bestFor = venue.bestFor ?? []
@@ -232,15 +232,8 @@ export function VenueKnowledgeCard({ venue }) {
     <View className="gap-4">
       {venue.summary ? <Txt className="text-sm leading-[22px] text-ink-200">{venue.summary}</Txt> : null}
 
-      {bestFor.length > 0 || chips.length > 0 || atmosphere.vibe ? (
+      {bestFor.length > 0 || chips.length > 0 ? (
         <View className="gap-3">
-          {atmosphere.vibe ? (
-            <View className="rounded-xl border border-radar-400/15 bg-radar-400/[.06] p-3">
-              <Txt className="text-[13px] leading-[21px] text-ink-200">
-                <Txt className="font-sans-semibold text-white">Overall vibe:</Txt> {atmosphere.vibe}
-              </Txt>
-            </View>
-          ) : null}
           <View className="flex-row flex-wrap gap-2">
             {bestFor.map(item => (
               <View key={item} className="rounded-full bg-white/[.08] px-2.5 py-1">
