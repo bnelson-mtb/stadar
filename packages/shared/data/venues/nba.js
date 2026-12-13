@@ -11,7 +11,6 @@ export const NBA_VENUES = {
     summary: "Downtown SLC home of the Jazz and NHL's Utah Mammoth: a steep bowl with famously close sightlines, mid-renovation to better fit hockey, and TRAX light rail at the door.",
     bestFor: ["NBA", "NHL", "concerts"],
     atmosphere: {
-      vibe: "Loud, engaged crowd that travels well from across the state",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -52,7 +51,6 @@ export const NBA_VENUES = {
     summary: "The Lakers' and Kings' downtown LA home at L.A. Live, with celebrity row, banner-heavy rafters, and the busiest arena calendar in the country.",
     bestFor: ["NBA", "NHL", "WNBA", "concerts"],
     atmosphere: {
-      vibe: "Show-business crowd for Lakers; Kings games are grittier and cheaper",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -93,7 +91,6 @@ export const NBA_VENUES = {
     summary: "The Clippers' $2B tech showcase (opened 2024) next to SoFi Stadium, with the all-standing Wall, halo scoreboard, and grab-and-go checkout-free concessions.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Designed-for-noise; The Wall's 51 rows of standing die-hards set the tone",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -134,7 +131,6 @@ export const NBA_VENUES = {
     summary: "Warriors' bayfront palace in Mission Bay: pricey, polished, with Thrive City plaza dining and Muni T-line service to the door.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Tech-money polished; still erupts properly for big moments",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -175,7 +171,6 @@ export const NBA_VENUES = {
     summary: "Kings' downtown arena attached to the DOCO plaza: loud, purple, famous for the beam, and among the greenest arenas in sports.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Starved-then-fed fanbase energy; Kings crowds punch above the market size",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -216,7 +211,6 @@ export const NBA_VENUES = {
     summary: "Trail Blazers home in the Rose Quarter on the east bank of the Willamette, with Rip City faithful, MAX light rail at the door, and Portland food inside.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Rip City loyalty runs deep, with strong crowds even in down years",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -257,7 +251,6 @@ export const NBA_VENUES = {
     summary: "Suns and Mercury home in downtown Phoenix (renamed from Footprint Center via PHX Arena in 2025), light-rail friendly with a walkable bar district around it.",
     bestFor: ["NBA", "WNBA", "concerts"],
     atmosphere: {
-      vibe: "Loud when the Suns are rolling; Mercury games have their own devoted following",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -298,7 +291,6 @@ export const NBA_VENUES = {
     summary: "Nuggets and Avalanche share this workhorse arena between downtown and the South Platte, with two championship-caliber tenants and easy light-rail access.",
     bestFor: ["NBA", "NHL", "concerts"],
     atmosphere: {
-      vibe: "Altitude-fueled and loud for both tenants; Avs games skew rowdier",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -339,7 +331,6 @@ export const NBA_VENUES = {
     summary: "Thunder home in downtown OKC next to Bricktown, a small-market crowd with big-market noise, and a new arena already approved to replace it (~2028-29).",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Loud OKC blue loyalty, among the NBA's most engaged home crowds",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -380,7 +371,6 @@ export const NBA_VENUES = {
     summary: "Timberwolves and Lynx home in the North Loop-adjacent downtown core, skyway-connected and next to Target Field.",
     bestFor: ["NBA", "WNBA", "concerts"],
     atmosphere: {
-      vibe: "Wolves crowds have grown loud with the winning era; Lynx games are a WNBA standard-bearer",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -421,7 +411,6 @@ export const NBA_VENUES = {
     summary: "Bucks' modern home with the Deer District plaza out front, where the outdoor watch-party culture is as famous as the building.",
     bestFor: ["NBA", "college basketball", "concerts"],
     atmosphere: {
-      vibe: "Milwaukee shows up, and title-era energy stuck around",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -462,7 +451,6 @@ export const NBA_VENUES = {
     summary: "The Madhouse on Madison: Bulls and Blackhawks under one massive roof on the Near West Side, with the Jordan statue out front.",
     bestFor: ["NBA", "NHL", "concerts"],
     atmosphere: {
-      vibe: "The Blackhawks anthem roar and Bulls intro lights are both bucket-list moments",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -503,7 +491,6 @@ export const NBA_VENUES = {
     summary: "The best-designed basketball building in America by many accounts: a retro fieldhouse downtown, home of the Pacers and Fever, walkable from everything in Indy.",
     bestFor: ["NBA", "WNBA", "concerts"],
     atmosphere: {
-      vibe: "Basketball-state reverence; Fever games now draw some of the loudest crowds in the WNBA",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -544,7 +531,6 @@ export const NBA_VENUES = {
     summary: "Cavs home on Gateway Plaza downtown (renamed Rocket Arena in 2025), sharing the block with Progressive Field and connected to the casino district.",
     bestFor: ["NBA", "AHL", "concerts"],
     atmosphere: {
-      vibe: "Loud and loyal; Cleveland treats the Cavs as civic property",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -585,7 +571,6 @@ export const NBA_VENUES = {
     summary: "Pistons and Red Wings share this District Detroit anchor, a gondola-seated, deconstructed-roof design that's among the best modern arenas in the league.",
     bestFor: ["NBA", "NHL", "concerts"],
     atmosphere: {
-      vibe: "Red Wings tradition meets rebuilding Pistons energy; concerts fill the gaps loudly",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -626,7 +611,6 @@ export const NBA_VENUES = {
     summary: "Hawks home next to the Georgia World Congress Center downtown, heavily renovated with courtside barbershop-style experiences and MARTA at the door.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Atlanta showtime: music-heavy production and a lively crowd",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -667,7 +651,6 @@ export const NBA_VENUES = {
     summary: "Hornets home in Uptown Charlotte, an easy, walkable arena with light rail beneath it and a mid-renovation refresh keeping it current.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Patient fanbase waiting on a winner; buzzes properly for stars and rivals",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -708,7 +691,6 @@ export const NBA_VENUES = {
     summary: "Heat home on Biscayne Bay downtown, with white-hot playoff culture, bayfront views from the upper concourse, and Metromover access.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Arrives late, stays loud; Heat culture is real once the building fills",
       noiseLevel: "High (playoffs) / Medium (regular season)",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -749,7 +731,6 @@ export const NBA_VENUES = {
     summary: "Magic home in downtown Orlando's Church Street district (renamed from Amway Center in late 2023), a tall atrium design with a rooftop bar overlooking the city.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Young-core excitement building as the Magic contend again",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -790,7 +771,6 @@ export const NBA_VENUES = {
     summary: "Pelicans home next door to the Superdome in the CBD. 'The Blender' shares all the Dome's logistics with a fraction of the crowd.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Easygoing NOLA crowd that turns raucous when Zion-era basketball clicks",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -831,7 +811,6 @@ export const NBA_VENUES = {
     summary: "Grizzlies home one block off Beale Street, with grit-and-grind culture and the best pregame street in the NBA outside the doors.",
     bestFor: ["NBA", "college basketball", "concerts"],
     atmosphere: {
-      vibe: "Chip-on-shoulder loud; Memphis identifies with this team hard",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -872,7 +851,6 @@ export const NBA_VENUES = {
     summary: "Rockets home in downtown Houston's southeast quadrant, an unflashy but comfortable arena walkable from the Main Street rail spine.",
     bestFor: ["NBA", "concerts"],
     atmosphere: {
-      vibe: "Quiet baseline, loud ceiling; Houston shows up when the Rockets matter",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -913,7 +891,6 @@ export const NBA_VENUES = {
     summary: "Spurs home on the east side of San Antonio, a rodeo-sharing barn with a devoted crowd, likely to be replaced by a downtown arena in the coming years.",
     bestFor: ["NBA", "rodeo", "concerts"],
     atmosphere: {
-      vibe: "Family-dynasty loyalty; the Wemby era re-electrified the building",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -954,7 +931,6 @@ export const NBA_VENUES = {
     summary: "Mavericks and Stars share this Victory Park anchor north of downtown Dallas, a handsome brick hangar with the DART rail a short walk away.",
     bestFor: ["NBA", "NHL", "concerts"],
     atmosphere: {
-      vibe: "Corporate-polished with real playoff bite for both tenants",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -995,7 +971,6 @@ export const NBA_VENUES = {
     summary: "The world's most famous arena, above Penn Station in Midtown: Knicks and Rangers under the iconic ceiling, with the best transit access in sports.",
     bestFor: ["NBA", "NHL", "college basketball", "boxing", "concerts"],
     atmosphere: {
-      vibe: "Celebrity-row theater for Knicks; Rangers crowds are the louder, saltier sibling",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -1036,7 +1011,6 @@ export const NBA_VENUES = {
     summary: "Nets home at Atlantic Terminal, the rusted-steel oculus building with nearly MSG-level transit access and Brooklyn's food scene around it.",
     bestFor: ["NBA", "WNBA", "boxing", "concerts"],
     atmosphere: {
-      vibe: "Event-crowd cool for Nets; Liberty games bring the borough's loudest sports energy now",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -1077,7 +1051,6 @@ export const NBA_VENUES = {
     summary: "Celtics and Bruins over North Station, with banner-saturated rafters, a compact loud bowl, and commuter rail literally beneath the seats.",
     bestFor: ["NBA", "NHL", "college hockey (Beanpot)", "concerts"],
     atmosphere: {
-      vibe: "Championship-entitled and loud; both tenants' crowds punish mistakes and reward effort",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -1118,7 +1091,6 @@ export const NBA_VENUES = {
     summary: "76ers and Flyers home in the South Philly sports complex (renamed from Wells Fargo Center in August 2025), with the Sixers planning a move around 2031.",
     bestFor: ["NBA", "NHL", "concerts"],
     atmosphere: {
-      vibe: "Philly hostile-passionate for both tenants; Flyers crowds are the old-school heart",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -1159,7 +1131,6 @@ export const NBA_VENUES = {
     summary: "Wizards and Capitals home in Chinatown/Gallery Place, mid-major renovation through 2027 after the teams committed to staying downtown, with Metro directly below.",
     bestFor: ["NBA", "NHL", "college basketball", "concerts"],
     atmosphere: {
-      vibe: "Caps crowds ('Rock the Red') carry the building; Wizards games are quieter",
       noiseLevel: "High (NHL) / Medium (NBA)",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -1200,7 +1171,6 @@ export const NBA_VENUES = {
     summary: "Raptors and Maple Leafs share Canada's busiest arena at Union Station, with Jurassic Park plaza culture outside and hockey-cathedral pricing inside.",
     bestFor: ["NBA", "NHL", "concerts"],
     atmosphere: {
-      vibe: "Leafs games are reverent and corporate low, loud up top; Raptors crowds are younger and rowdier",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"

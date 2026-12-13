@@ -10,7 +10,6 @@ export const CBB_SEC_VENUES = {
     summary: "Alabama's 15,000-seat basketball barn, a football-first school's hoops home that gets genuinely loud during the Crimson Tide's recent tournament runs.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Grows loud with winning; the up-tempo Nate Oats era filled it with energy",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -51,7 +50,6 @@ export const CBB_SEC_VENUES = {
     summary: "Arkansas's 19,000-seat 'Basketball Palace of Mid-America,' one of the SEC's largest and loudest hoops houses, with Hog Calls echoing off the roof.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Woo Pig hoops fervor: big, loud, and hostile on marquee nights",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -92,7 +90,6 @@ export const CBB_SEC_VENUES = {
     summary: "Auburn's 9,100-seat bandbox, one of the SEC's smallest and loudest arenas, where the Bruce Pearl era turned every home game into a white-hot sellout.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Tiny, deafening, and elite: a top-5 college hoops atmosphere in the country",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -133,7 +130,6 @@ export const CBB_SEC_VENUES = {
     summary: "Florida's 10,000-seat 'O'Dome,' a distinctive fabric-roofed arena where the Rowdy Reptiles student section drives a fierce home-court edge.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Rowdy Reptiles intensity in a compact, modern-renovated bowl",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -174,7 +170,6 @@ export const CBB_SEC_VENUES = {
     summary: "Georgia's 10,500-seat coliseum, a classic 1964 dome that fills for marquee SEC visitors in a football-first town.",
     bestFor: ["college basketball", "college gymnastics"],
     atmosphere: {
-      vibe: "Loud for big games, sleepy for cupcakes; a football school's hoops venue",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -215,7 +210,6 @@ export const CBB_SEC_VENUES = {
     summary: "College basketball's cathedral: Kentucky's 20,500-seat downtown arena, the largest purpose-built basketball venue in the country, where hoops is the state religion.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Big Blue Nation reverence, a shrine where 20,000 hang on every possession",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -256,7 +250,6 @@ export const CBB_SEC_VENUES = {
     summary: "LSU's UFO-shaped 'PMAC,' a distinctive domed arena named for Pistol Pete Maravich, loud when the Tigers roll and hosting championship gymnastics.",
     bestFor: ["college basketball", "college gymnastics"],
     atmosphere: {
-      vibe: "The Deaf Dome earns its nickname on big nights; gymnastics meets are enormous",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -297,7 +290,6 @@ export const CBB_SEC_VENUES = {
     summary: "Ole Miss's 9,500-seat Pavilion (opened 2016), one of the SEC's newest and best-designed arenas, intimate and steep with a modern concourse.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "New-building buzz; steep and loud when the Rebels are competitive",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -338,7 +330,6 @@ export const CBB_SEC_VENUES = {
     summary: "Mississippi State's 'Hump,' a 10,500-seat coliseum where cowbells cross over from football and the Bulldogs pull marquee upsets.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Cowbell-clanging maroon intensity on big nights",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -379,7 +370,6 @@ export const CBB_SEC_VENUES = {
     summary: "Missouri's 15,000-seat arena. The Antlers student section brings the venom, and the building fills for SEC marquee visitors.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The Antlers give it a hostile, witty edge; loud for ranked games",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -420,7 +410,6 @@ export const CBB_SEC_VENUES = {
     summary: "Oklahoma's 11,500-seat arena south of the football stadium, a classic SEC-newcomer hoops home that gets loud for Bedlam-era and marquee visits.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Crimson-and-cream loud on big nights; football-first town's hoops venue",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -461,7 +450,6 @@ export const CBB_SEC_VENUES = {
     summary: "South Carolina's 18,000-seat downtown arena, the SEC's largest capacity for basketball, home to the powerhouse women's program (Dawn Staley) as much as the men.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Women's games are national-title-caliber loud; men's crowds surge for SEC contenders",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -502,7 +490,6 @@ export const CBB_SEC_VENUES = {
     summary: "Tennessee's 21,000-seat arena (renamed from Thompson-Boling in 2024), one of the SEC's biggest and loudest hoops houses, packed for the Rick Barnes-era Vols.",
     bestFor: ["college basketball", "college gymnastics"],
     atmosphere: {
-      vibe: "Big-orange loud, a top-tier SEC basketball environment on marquee nights",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -543,7 +530,6 @@ export const CBB_SEC_VENUES = {
     summary: "Texas's 15,000-seat arena (opened 2022), a downtown-adjacent, concert-grade building that gave Longhorn hoops a modern, loud home for the SEC era.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Modern and loud; the new building energized a historically soft hoops crowd",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -584,7 +570,6 @@ export const CBB_SEC_VENUES = {
     summary: "Texas A&M's 12,500-seat arena. The Reed Rowdies student section drives energy in a building that fills for SEC contenders.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Aggie-loud with the yell-culture crossover; big for marquee SEC nights",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -625,7 +610,6 @@ export const CBB_SEC_VENUES = {
     summary: "Vanderbilt's quirky 1952 gym: the benches are at the ends of the court (not the sides) and the elevated playing floor makes it college basketball's most eccentric building.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Idiosyncratic and intimate; a genuine architectural oddity beloved by hoops purists",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"

@@ -10,7 +10,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Illinois's flying-saucer arena (a cable-suspended 1963 dome), with 15,000 orange-clad fans making it one of the Big Ten's loudest on marquee nights.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Orange Krush student section drives elite noise for big games",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -51,7 +50,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Indiana's cathedral of college basketball. The towering side bleachers and the candy-striped warmups make Assembly Hall one of the sport's holy sites.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Five-banner reverence; the steep side stands loom over the floor for maximum intimidation",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -92,7 +90,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Iowa's below-ground arena: you enter at the top and descend into a steep 15,000-seat bowl, a design that traps noise for both the men's and powerhouse women's programs.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The Caitlin Clark era made women's games a national phenomenon; men's crowds surge for rivals",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -133,7 +130,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Maryland's 17,000-seat arena. The Wall student section and the 'Amen' chant give Terps hoops a hostile, Metro-accessible home inside the Beltway.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The Wall brings profane intensity; loud for ranked Big Ten visitors",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -174,7 +170,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Michigan's 12,700-seat arena, a renovated classic near the Big House where the Maize Rage student section drives energy for Wolverine hoops.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Maize Rage-led and loud for rivals; renovation modernized the classic bowl",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -215,7 +210,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Michigan State's 14,800-seat arena. The Izzone student section and Tom Izzo's championship legacy make it one of the Big Ten's most feared home courts.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The Izzone brings sustained, organized noise, a genuine top-tier college atmosphere",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -256,7 +250,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Minnesota's 'Barn,' a 1928 gym with a signature raised floor (the court sits above the front rows), one of college basketball's most charming architectural oddities.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Old-barn intimacy; the raised court and low ceiling trap noise beautifully",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -297,7 +290,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Nebraska's 15,500-seat downtown arena in the Haymarket, a modern building that gets loud when the Huskers push toward the tournament bubble.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Red-clad and hungry for a first NCAA tournament win; loud for ranked visits",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -338,7 +330,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Northwestern's renovated 7,000-seat arena: the Big Ten's smallest and most intimate hoops home, a short train ride from downtown Chicago.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Intimate and increasingly loud as NU basketball found its footing",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -379,7 +370,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Ohio State's 18,800-seat arena, one of the Big Ten's largest, filling for marquee hoops in a football-first town.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Big and loud for ranked games; scarlet-and-gray energy",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -420,7 +410,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Oregon's 12,300-seat arena, a Nike-money design showcase with the striking 'Deep in the Woods' court pattern, home to the Ducks and a powerhouse women's program.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Modern and design-forward; the Pit Crew student section brings the noise",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -461,7 +450,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Penn State's 15,000-seat arena next to Beaver Stadium, a football-school hoops home that packs in for the occasional marquee Big Ten night.",
     bestFor: ["college basketball", "concerts"],
     atmosphere: {
-      vibe: "Grows loud for ranked visitors; a football town's basketball venue",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -502,7 +490,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Purdue's 14,200-seat dome. The Paint Crew, the World's Largest Drum, and a domed roof that traps sound make Mackey one of the loudest buildings in college basketball.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "A perennial top-3 home-court atmosphere; the domed roof creates a wall of sound",
       noiseLevel: "Very high (one of the loudest in the sport)",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -543,7 +530,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Rutgers's 8,000-seat arena (still 'The RAC' to everyone), a cramped, deafening bandbox that ranked among the toughest home courts in the country during the Steve Pikiell era.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "The RAC is a genuine bear pit: small, loud, and hostile to ranked visitors",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -584,7 +570,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "UCLA's historic 13,800-seat arena: John Wooden's house of 11 national titles, renovated but still dripping with the sport's richest banner history.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Reverent and history-soaked; the championship banners are the sport's most impressive collection",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -625,7 +610,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "USC's 10,300-seat arena near downtown LA, a modern, comfortable building that fills for the crosstown rivalry and marquee Big Ten visits.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Cardinal-and-gold energy that surges for UCLA and ranked opponents",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -666,7 +650,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Washington's historic 10,000-seat 'Hec Ed,' a 1927 pavilion with a distinctive arched roof, renovated into an intimate, loud home for Husky hoops.",
     bestFor: ["college basketball"],
     atmosphere: {
-      vibe: "Old-arena charm with modern amenities; the Dawg Pack drives the noise",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Indoor"
@@ -707,7 +690,6 @@ export const CBB_BIG_TEN_VENUES = {
     summary: "Wisconsin's 17,000-seat arena: the Grateful Red student section, 'Jump Around' crossover energy, and one of the Big Ten's toughest home courts for both basketball and hockey.",
     bestFor: ["college basketball", "college hockey"],
     atmosphere: {
-      vibe: "Grateful Red-driven and loud; Wisconsin protects home court fiercely",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor"

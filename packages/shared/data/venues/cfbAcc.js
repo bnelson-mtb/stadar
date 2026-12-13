@@ -12,7 +12,6 @@ export const CFB_ACC_VENUES = {
     summary: "Boston College's compact 44,000-seat home on a leafy suburban campus: the smallest Power 4 stadium in the Northeast, with T access and a genuine college-town feel inside a big city.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Superfans-driven and intimate; the closeness makes it loud when BC is bowling",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -53,7 +52,6 @@ export const CFB_ACC_VENUES = {
     summary: "Cal's 1923 stadium in the Berkeley hills, straddling the Hayward Fault, with Tightwad Hill's free view above the rim and San Francisco Bay panoramas from the west stands.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Bay Area laid-back with real bite for Big Game week vs Stanford",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -94,7 +92,6 @@ export const CFB_ACC_VENUES = {
     summary: "Death Valley: Clemson's 81,000-seat cathedral where players rub Howard's Rock and run down the hill, one of college football's most iconic entrances.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Orange-soaked and thunderous; the pregame hill run detonates the crowd",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -135,7 +132,6 @@ export const CFB_ACC_VENUES = {
     summary: "Duke's football home on West Campus, a Gothic-adjacent bowl that once hosted a Rose Bowl (1942), still modest but energized in the program's better years.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Basketball-school football that peaks for ranked seasons; intimate scale",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -176,7 +172,6 @@ export const CFB_ACC_VENUES = {
     summary: "Florida State's brick-clad 79,000-seat home, with Osceola and Renegade planting the flaming spear at midfield and the War Chant echoing off the largest continuous brick structure in the US.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "War Chant tomahawk-chop fervor; night games in Tallahassee are genuinely intimidating",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -217,7 +212,6 @@ export const CFB_ACC_VENUES = {
     summary: "Georgia Tech's home on Grant Field, the oldest on-campus stadium in FBS (1913), tucked into Midtown Atlanta with skyline views over the north end.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Old-school engineering-school pride in a modern city; the Ramblin' Wreck leads the team out",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -258,7 +252,6 @@ export const CFB_ACC_VENUES = {
     summary: "Louisville's home (renamed from Cardinal Stadium in 2023) on the south end of campus, a modern 60,000-seat bowl with strong tailgating and Cardinal-red intensity.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Card-red loud when ranked; the ACC move raised the profile of home Saturdays",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -299,7 +292,6 @@ export const CFB_ACC_VENUES = {
     summary: "North Carolina's tree-ringed stadium, one of the sport's prettiest settings, tucked into a pine grove on a classic Southern campus, with the Bell Tower nearby.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Carolina-blue relaxed; big-visitor days and the Bill Belichick-era spotlight raised the volume",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -340,7 +332,6 @@ export const CFB_ACC_VENUES = {
     summary: "NC State's home next to Lenovo Center (the Hurricanes' arena), with a shared parking-lot tailgate empire and a red-clad, cowbell-adjacent Wolfpack crowd.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Wolfpack red and rowdy; the shared complex creates one of the ACC's biggest tailgate scenes",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -381,7 +372,6 @@ export const CFB_ACC_VENUES = {
     summary: "SMU's intimate 32,000-seat stadium in affluent University Park. The Mustangs' ACC arrival brought new juice to a small, moneyed, walkable venue near downtown Dallas.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Boulevard tailgate elegance meets rising-program energy after the ACC move and playoff push",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -422,7 +412,6 @@ export const CFB_ACC_VENUES = {
     summary: "Stanford's rebuilt 50,000-seat bowl on the Farm, a low, intimate stadium in Silicon Valley, home of the Axe rivalry with Cal and the irreverent Stanford Band.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Tech-campus mellow; the Band's chaos and Big Game week supply the edge",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -463,7 +452,6 @@ export const CFB_ACC_VENUES = {
     summary: "Syracuse's domed home (renamed from Carrier Dome in 2022), the only domed stadium in the Northeast and the largest on-campus dome, hosting both Orange football and basketball.",
     bestFor: ["college football", "college basketball"],
     atmosphere: {
-      vibe: "The Loud House lives up to the name indoors: orange-clad and echoing",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor (fixed roof)"
@@ -504,7 +492,6 @@ export const CFB_ACC_VENUES = {
     summary: "Virginia's home a short walk from Jefferson's Academical Village, with the Hoo crowd, blue-and-orange tailgates on the surrounding fields, and Blue Ridge foothills beyond.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Genteel Virginia tailgating with pockets of real noise; the program's rebuild raised stakes",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -545,7 +532,6 @@ export const CFB_ACC_VENUES = {
     summary: "Virginia Tech's 65,000-seat home in the Blue Ridge, where 'Enter Sandman' shakes the stands as the Hokies jump before kickoff, one of the great entrance traditions in sports.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Maroon-and-orange mayhem; the Enter Sandman jump is a bucket-list college football moment",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -586,7 +572,6 @@ export const CFB_ACC_VENUES = {
     summary: "Wake Forest's intimate 31,000-seat home (renamed from Truist Field in 2024), the smallest Power 4 stadium, with tight sightlines and Deacon-black tailgates.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Small-school family energy that punches up for ranked Deacons seasons",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -627,7 +612,6 @@ export const CFB_ACC_VENUES = {
     summary: "Notre Dame's 77,000-seat home in the shadow of Touchdown Jesus, the sport's most storied independent program, with the Golden Dome, the leprechaun, and the marching band's Victory March.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "History-soaked and reverent; a Notre Dame home Saturday is a pilgrimage as much as a game",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"

@@ -141,14 +141,8 @@ function VenueKnowledgeCard({ venue }) {
         <p className="text-sm leading-relaxed text-ink-200">{venue.summary}</p>
       )}
 
-      {(bestFor.length > 0 || atmosphereChips.length > 0 || atmosphere.vibe) && (
+      {(bestFor.length > 0 || atmosphereChips.length > 0) && (
         <div className="space-y-3">
-          {atmosphere.vibe && (
-            <p className="rounded-xl border border-radar-400/15 bg-radar-400/[.06] p-3 text-[13px] leading-relaxed text-ink-200">
-              <span className="font-semibold text-white">Overall vibe:</span> {atmosphere.vibe}
-            </p>
-          )}
-
           <div className="flex flex-wrap gap-2">
             {bestFor.map((item) => (
               <span key={item} className="rounded-full bg-white/[.08] px-2.5 py-1 text-[11px] font-semibold text-ink-200">

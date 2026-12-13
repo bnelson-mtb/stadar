@@ -11,7 +11,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Utah's 51,000-seat home on the hill above downtown SLC, with stunning Wasatch views over the east rim, the home of the 2002 (and 2034) Olympic cauldron, and the MUSS student section driving one of the West's best atmospheres.",
     bestFor: ["college football", "national outside events"],
     atmosphere: {
-      vibe: "Feels bigger and louder than 51k; third-down jumps and sustained noise make for a classic college football experience",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -52,7 +51,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "BYU's 63,000-seat home framed by the Wasatch's steepest faces, one of the best mountain backdrops in college football, with a notably family-heavy crowd.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Tall, spacious, and loud; the Cougar crowd travels from the whole Mormon corridor",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -93,7 +91,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Arizona's on-campus bowl in midtown Tucson, with desert-sunset backdrops and a schedule where September games start at furnace temperatures.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Basketball-school football that wakes up for Territorial Cup season",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -134,7 +131,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Arizona State's home carved between two desert buttes in Tempe: renovated, light-rail served, and dramatic at sunset.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Pitchfork-up party school energy; the Big 12 title run era brought real heat back",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -175,7 +171,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Baylor's 2014-built riverside home on the Brazos, with sailgating flotillas, a suspension-bridge walk from campus, and one of the sport's best modern settings.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Green-and-gold family energy with a riverfront festival feel",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -216,7 +211,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Cincinnati's 1915 on-campus bowl sunken into the middle of the university, one of football's oldest venues, with buildings looming right over the stands.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Compact urban-campus intensity; the closeness makes 40k feel like more",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -257,7 +251,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Colorado's 1924 stadium at the foot of the Flatirons, with Ralphie the buffalo's charge, mountain light, and the Prime-era spotlight still on it.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Boulder-eclectic meets big-time buzz, and Ralphie's Run is the best live entrance in sports",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -298,7 +291,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Houston's on-campus stadium (renamed from TDECU Stadium for 2026), a compact 40,000-seat venue with downtown skyline views and light rail service.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Commuter-school crowds that spike hard for ranked opponents and rivalry dates",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -339,7 +331,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Iowa State's home, the only FBS stadium named for a Black athlete, with a farm-belt tailgate scene and Cy-Hawk hostility when Iowa visits.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Loyal-through-everything cardinal-and-gold; the Matt Campbell era made Saturdays matter",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -380,7 +371,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Kansas's rebuilt home (major 2024-25 renovation) on the hill below the campanile, where the basketball school finally gave football a modern venue.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Renovation-era optimism; KU football crowds grew with the winning and the new building",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -421,7 +411,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Kansas State's home in the Little Apple, with the Wabash Cannonball tradition and a fanbase that shows up rain, shine, or rebuilding year.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Purple-loyal and family-run-program proud; louder than its size on big nights",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -462,7 +451,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Oklahoma State's orange-clad home: Pistol Pete, the paddle people, and one of the closest-to-the-field sideline configurations in the sport.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Orange Power chants in a tight, loud box; Bedlam's end refocused rivalry energy on the Big 12 slate",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -503,7 +491,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "TCU's rebuilt art-deco jewel: small (47,000), handsome, and loud when the Frogs are rolling, in Fort Worth's most pleasant campus neighborhood.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Purple-clad boutique-program pride; the 2022 title-game run era reset expectations",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -544,7 +531,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "Texas Tech's West Texas home: tortilla tosses, the Masked Rider's charge, and a Raider Power crowd that turns dust-bowl evenings electric.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Guns Up and chaotic; Lubbock crowds have real menace on big nights",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -585,7 +571,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "UCF's Bounce House, the stadium that literally sways when the crowd jumps, on the nation's largest campus by enrollment.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Young, loud, and bouncing; the structure's flex is a feature, not a flaw",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -626,7 +611,6 @@ export const CFB_BIG_12_VENUES = {
     summary: "West Virginia's hillside home, where 'Take Me Home, Country Roads' sung by 60,000 after wins is one of the sport's genuinely moving traditions.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Appalachian-fierce; Morgantown night games have an old-school edge",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"

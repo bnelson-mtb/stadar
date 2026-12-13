@@ -10,7 +10,6 @@ export const CFB_SEC_VENUES = {
     summary: "Alabama's 100,000-seat cathedral: Walk of Champions statues, 'Dixieland Delight' in the fourth quarter, and the sport's most sustained dynasty culture.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Expectation-heavy and huge; big games are among the loudest environments in sports",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -51,7 +50,6 @@ export const CFB_SEC_VENUES = {
     summary: "Arkansas's Ozark-hilltop home, with 'Calling the Hogs' echoing off the hills and one of the SEC's more scenic settings.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Woo Pig Sooie communal; the Hog Call is a genuine all-stadium ritual",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -92,7 +90,6 @@ export const CFB_SEC_VENUES = {
     summary: "Auburn's 87,000-seat home. The War Eagle flight before kickoff is college football's best pregame moment, and Toomer's Corner gets rolled after wins.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "War Eagle fervor in a true college-town bowl, underestimated loud",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -133,7 +130,6 @@ export const CFB_SEC_VENUES = {
     summary: "The Swamp: Florida's steep, sunken bowl where the humidity is a home-field weapon and 'only Gators get out alive.'",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Steep, close, and swampy-loud; 'We Are the Boys' at the third-quarter break is the singalong",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -174,7 +170,6 @@ export const CFB_SEC_VENUES = {
     summary: "Georgia's 92,000-seat home 'Between the Hedges,' with privet hedges ringing the field, Uga on the sideline, and championship-era crowds in Athens's great college town.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Dynasty-confident and deafening for night games; the light show to 'Krypton' is a modern tradition",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -215,7 +210,6 @@ export const CFB_SEC_VENUES = {
     summary: "Kentucky's football home, a right-sized 61,000 bowl where basketball-school stereotypes go to die on good Saturdays.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Underdog-hungry; when UK football is good, the town notices loudly",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -256,7 +250,6 @@ export const CFB_SEC_VENUES = {
     summary: "Death Valley: LSU's 102,000-seat monster where night games have registered on seismographs and the pregame Cajun tailgate is the best food scene in sports.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Night games here are the consensus best atmosphere in American sports: hostile, humid, deafening",
       noiseLevel: "Very high (a category of its own at night)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -297,7 +290,6 @@ export const CFB_SEC_VENUES = {
     summary: "Mississippi State's home, famous for cowbells: the NCAA-sanctioned ringing turns 60,000 fans into a percussion section.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Cowbell cacophony, a unique sonic experience in the sport",
       noiseLevel: "Very high (metallic)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -338,7 +330,6 @@ export const CFB_SEC_VENUES = {
     summary: "Mizzou's home with the giant rock 'M' above the north end zone, a bowl-in-a-valley setting, and Truman the Tiger working the crowd.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Midwest-earnest SEC energy; big when ranked, mellow otherwise",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -379,7 +370,6 @@ export const CFB_SEC_VENUES = {
     summary: "The Palace on the Prairie: Oklahoma's 84,000-seat home where the Sooner Schooner charges after scores and the program's blue-blood history saturates everything.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Boomer Sooner on loop: confident, traditional, and loud",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -420,7 +410,6 @@ export const CFB_SEC_VENUES = {
     summary: "Ole Miss's home a short walk from The Grove, the sport's most famous tailgate, where the pregame in blazers and sundresses outshines most games.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Genteel-rowdy; The Grove's garden party rolls into a loud, red-and-blue bowl",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -461,7 +450,6 @@ export const CFB_SEC_VENUES = {
     summary: "South Carolina's 77,000-seat home, where the 2001 Sandstorm entrance with white towels swirling is one of the sport's great sensory moments.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Sandstorm turns the place feral; sustained loud for a program that savors every big win",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -502,7 +490,6 @@ export const CFB_SEC_VENUES = {
     summary: "Tennessee's 101,000-seat riverside giant: checkerboard end zones, the Vol Navy docking on the Tennessee River, and Rocky Top on infinite repeat.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Orange-checkerboard mania; post-2022 Neyland reclaimed top-tier loud",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -543,7 +530,6 @@ export const CFB_SEC_VENUES = {
     summary: "Texas's 100,000-seat home with Bevo in his corner pen and the tower glowing burnt orange after wins. SEC-era Texas is a max-demand ticket again.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Big-money big-crowd confidence, with 'Texas Fight' and Hook 'em everywhere",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -584,7 +570,6 @@ export const CFB_SEC_VENUES = {
     summary: "Texas A&M's 102,000-seat colossus: the 12th Man standing all game, Midnight Yell the night before, and the SEC's largest capacity.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Military-precision crowd participation; yells are choreographed, constant, and enormous",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -625,7 +610,6 @@ export const CFB_SEC_VENUES = {
     summary: "Vanderbilt's renovated campus stadium, the SEC's smallest, in its most fun city, where visiting fans often outnumber the home crowd.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Intimate and often visitor-heavy; the Diamond Dogs-era momentum has boosted home energy",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"

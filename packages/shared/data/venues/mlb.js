@@ -13,7 +13,6 @@ export const MLB_VENUES = {
     summary: "The Big A: MLB's fourth-oldest park, a comfortable classic off the 57 freeway with the famous halo marquee and rock-pile waterfall in center.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Family-forward Orange County calm; Rally Monkey nostalgia endures",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -54,7 +53,6 @@ export const MLB_VENUES = {
     summary: "Retractable-roof, air-conditioned Diamondbacks home downtown. The pool in right-center and light rail at the door make it the desert's most practical ballpark.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Casual and cool (literally); the roof stays closed most of the summer",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof (closed in summer)"
@@ -95,7 +93,6 @@ export const MLB_VENUES = {
     summary: "Braves home in Cobb County, wrapped in The Battery, the sport's most complete ballpark-village, where the pregame neighborhood is half the ticket's value.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Chop-chanting, packed, and social; the Battery keeps energy flowing all night",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -136,7 +133,6 @@ export const MLB_VENUES = {
     summary: "The park that started the retro-ballpark revolution (1992), with the B&O Warehouse backdrop, Eutaw Street's Boog's BBQ, and downtown Baltimore at the gates.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Baseball-romantic; the young-core era re-filled the seats with orange",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -177,7 +173,6 @@ export const MLB_VENUES = {
     summary: "America's oldest ballpark (1912): the Green Monster, Pesky's Pole, and a century of quirks in the middle of a living Boston neighborhood.",
     bestFor: ["MLB", "concerts"],
     atmosphere: {
-      vibe: "Cathedral crossed with a pub: 'Sweet Caroline' in the 8th, tourists and die-hards shoulder to shoulder",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -218,7 +213,6 @@ export const MLB_VENUES = {
     summary: "The Friendly Confines (1914): ivy walls, hand-turned scoreboard, rooftop bleachers across Waveland and Sheffield, and Wrigleyville wrapped around it all.",
     bestFor: ["MLB", "concerts"],
     atmosphere: {
-      vibe: "Half ballgame, half street festival; the neighborhood is the experience",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -259,7 +253,6 @@ export const MLB_VENUES = {
     summary: "White Sox home in Bridgeport on the South Side, an underrated food park with easy Red Line access and famously cheap tickets.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "South Side local pride, sparse in rebuild years but genuinely fun when full",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -300,7 +293,6 @@ export const MLB_VENUES = {
     summary: "Reds home on the Ohio River next to The Banks, with riverboat smokestacks in center field and the baseball-original franchise's museum at the gate.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Old-baseball-town warmth; fireworks Fridays are a family institution",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -341,7 +333,6 @@ export const MLB_VENUES = {
     summary: "Guardians home on the Gateway block downtown, a renovated 90s gem with a famously rowdy bullpen-adjacent right field district.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Midwest-earnest with drum-in-the-bleachers tradition",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -382,7 +373,6 @@ export const MLB_VENUES = {
     summary: "Mile-high baseball in LoDo: thin-air homers, the Rooftop party deck, mountain sunsets, and the purple row marking exactly 5,280 feet.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Social-first; the Rooftop crowd sometimes outnumbers the baseball-watchers",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -423,7 +413,6 @@ export const MLB_VENUES = {
     summary: "Tigers home downtown with the giant tiger statues, a Ferris wheel and carousel inside, and Ford Field next door.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Family-forward with old-franchise bones; buzzing again as the Tigers contend",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -464,7 +453,6 @@ export const MLB_VENUES = {
     summary: "Astros home downtown (renamed from Minute Maid Park in 2025), with a retractable roof, the left-field train, and the Crawford Boxes' short porch.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Championship-era confidence; loud with the roof closed",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof (closed most of summer)"
@@ -505,7 +493,6 @@ export const MLB_VENUES = {
     summary: "The K: crown-topped scoreboard and the famous outfield fountains, sharing the Truman Sports Complex with Arrowhead while the Royals pursue a new ballpark.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Fountains-and-family calm with 2015-vintage loyalty underneath",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -546,7 +533,6 @@ export const MLB_VENUES = {
     summary: "Baseball's third-oldest park (1962) carved into Chavez Ravine, with palm trees, San Gabriel views, Dodger Dogs, and the sport's biggest capacity.",
     bestFor: ["MLB", "concerts"],
     atmosphere: {
-      vibe: "Arrives in the 2nd, leaves in the 8th, loud in between: LA's most reliable communal event",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -587,7 +573,6 @@ export const MLB_VENUES = {
     summary: "Retractable-roof Marlins home in Little Havana: air-conditioned, art-splashed, and never crowded, with genuinely great Cuban food inside.",
     bestFor: ["MLB", "international soccer/baseball (WBC)"],
     atmosphere: {
-      vibe: "Quiet most nights; erupts for WBC and Cuban-heritage events",
       noiseLevel: "Low-medium",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof (closed in summer)"
@@ -628,7 +613,6 @@ export const MLB_VENUES = {
     summary: "Brewers home with the fan-shaped retractable roof, MLB's best tailgating scene, the sausage race, and Bernie's dugout slide.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Wisconsin tailgate culture transplanted to baseball: social, beery, and warm",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof"
@@ -669,7 +653,6 @@ export const MLB_VENUES = {
     summary: "Twins home in the North Loop: limestone-clad, transit-served, and regularly rated among MLB's best modern parks despite April's cold reality.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Minnesota-nice with real baseball bones",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -710,7 +693,6 @@ export const MLB_VENUES = {
     summary: "Mets home in Flushing, with the Jackie Robinson Rotunda, the Home Run Apple, Shake Shack in center field, and the 7 train to the gates.",
     bestFor: ["MLB", "concerts"],
     atmosphere: {
-      vibe: "Long-suffering wit turned big-payroll hope, with Queens loud when it matters",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -751,7 +733,6 @@ export const MLB_VENUES = {
     summary: "The Yankees' marble-and-frieze cathedral in the South Bronx, with Monument Park, the Bleacher Creatures' roll call, and NYCFC soccer on off-days until Etihad Park opens (~2027).",
     bestFor: ["MLB", "MLS", "college football (Pinstripe Bowl)"],
     atmosphere: {
-      vibe: "Imperial-franchise expectation; October here is a different sport",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -792,7 +773,6 @@ export const MLB_VENUES = {
     summary: "The Athletics' temporary home (2025 until the Las Vegas ballpark opens, ~2028), a Triple-A park across the river from downtown Sacramento hosting big-league baseball at minor-league intimacy.",
     bestFor: ["MLB", "minor league baseball"],
     atmosphere: {
-      vibe: "Novelty-era intimacy: 14,000 seats of major leaguers up close",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -833,7 +813,6 @@ export const MLB_VENUES = {
     summary: "Phillies home in the South Philly complex, with Ashburn Alley's food row, the Liberty Bell in right-center, and October crowds that shake broadcast cameras.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "The loudest sustained regular-season crowds in baseball since 2022",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -874,7 +853,6 @@ export const MLB_VENUES = {
     summary: "Consensus pick for the most beautiful ballpark in America, with the Clemente Bridge walk, the downtown skyline over the outfield, and the Allegheny beyond the right-field wall.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Gorgeous and gentle; the view outdraws the (usually rebuilding) team",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -915,7 +893,6 @@ export const MLB_VENUES = {
     summary: "Padres home in the Gaslamp Quarter, with the Western Metal Supply building in left field, the Park at the Park lawn, and the best ballpark weather in the majors.",
     bestFor: ["MLB", "concerts"],
     atmosphere: {
-      vibe: "Sold-out and loud in the Padres' win-now era; San Diego finally has the crowds the park deserved",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -956,7 +933,6 @@ export const MLB_VENUES = {
     summary: "Giants home on McCovey Cove, with splash hits, the Coke bottle slide, garlic fries, and the most scenic waterfront setting in the majors.",
     bestFor: ["MLB", "concerts"],
     atmosphere: {
-      vibe: "Postcard-beautiful and knowledgeable; bring layers, always",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -997,7 +973,6 @@ export const MLB_VENUES = {
     summary: "Mariners home in SODO with a retractable umbrella-roof (open sides, covered top), sushi-grade food, the 'Pen bar district inside, and Link light rail nearby.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Long-patient fanbase with real bite when contention appears",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof (umbrella style: covers, doesn't enclose)"
@@ -1038,7 +1013,6 @@ export const MLB_VENUES = {
     summary: "Cardinals home downtown with the Arch framed over the outfield and Ballpark Village across the street, where baseball's self-styled best fans make a sea of red.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Church-of-baseball earnest: knowledgeable, polite, and packed regardless of standings",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -1079,7 +1053,6 @@ export const MLB_VENUES = {
     summary: "The Rays' fixed-dome home, reopened for 2026 with a rebuilt roof and refreshed interior after Hurricane Milton forced the 2025 season to Tampa. Catwalks, rays touch tank, and all.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Quirky and intimate: small crowds, analytics-darling team, cowbells",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Indoor (fixed dome)"
@@ -1120,7 +1093,6 @@ export const MLB_VENUES = {
     summary: "Rangers' retractable-roof, air-conditioned home (2020) across from AT&T Stadium, the World Series-winning answer to Texas summer.",
     bestFor: ["MLB", "college baseball", "concerts"],
     atmosphere: {
-      vibe: "Comfortable and loud when full; the 2023 title era reset expectations",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof (closed all summer)"
@@ -1161,7 +1133,6 @@ export const MLB_VENUES = {
     summary: "The former SkyDome downtown at the CN Tower's feet, with a retractable roof, hotel rooms overlooking center field, and a major bowl renovation completed in 2024.",
     bestFor: ["MLB", "concerts"],
     atmosphere: {
-      vibe: "A whole country's team; Jays crowds draw from coast to coast and get loud",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof"
@@ -1202,7 +1173,6 @@ export const MLB_VENUES = {
     summary: "Nationals home in the Navy Yard, the ballpark that regenerated a neighborhood, with the racing presidents, Capitol views from the upper deck, and Metro at the gate.",
     bestFor: ["MLB"],
     atmosphere: {
-      vibe: "Political-city casual, with packed happy-hour energy on summer Fridays",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"

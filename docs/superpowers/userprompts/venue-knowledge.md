@@ -11,7 +11,6 @@ export const VENUE_KNOWLEDGE = {
 
     bestFor: ["WNBA", "boxing", "college basketball"],
     atmosphere: {
-      vibe: "Resort arena, lively but manageable",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Indoor"

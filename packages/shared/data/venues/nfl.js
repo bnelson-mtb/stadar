@@ -12,7 +12,6 @@ export const NFL_VENUES = {
     summary: "Brand-new $2.1B home of the Bills (opened June 2026): smallest NFL capacity at ~60,000, built for weather with a snow-melt system and wind-reducing design, and still surrounded by the NFL's most famous tailgating lots.",
     bestFor: ["NFL"],
     atmosphere: {
-      vibe: "Bills Mafia intensity in a modern building",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -53,7 +52,6 @@ export const NFL_VENUES = {
     summary: "Suburban fortress between Boston and Providence with the Patriot Place shopping/dining complex attached: great pregame options, but plan around Route 1 traffic.",
     bestFor: ["NFL", "MLS", "college football"],
     atmosphere: {
-      vibe: "Big-event suburban stadium; Revolution games are far mellower than Patriots Sundays",
       noiseLevel: "High (NFL) / Medium (MLS)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -94,7 +92,6 @@ export const NFL_VENUES = {
     summary: "82,500-seat shared home of the Giants and Jets in the Meadowlands: massive, easy to see from anywhere, and best reached by train rather than car.",
     bestFor: ["NFL", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "Corporate-big NFL; crowd energy depends heavily on which team is home and how the season is going",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -135,7 +132,6 @@ export const NFL_VENUES = {
     summary: "Canopy-covered bowl that shades most seats from the Florida sun, home of the Dolphins and Miami Hurricanes football, plus F1 and the Miami Open.",
     bestFor: ["NFL", "college football", "international soccer"],
     atmosphere: {
-      vibe: "Laid-back South Florida crowd that heats up for rivalry games; Canes games bring their own energy",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy shades most seats)"
@@ -176,7 +172,6 @@ export const NFL_VENUES = {
     summary: "Riverfront home of the Steelers and Pitt football on the North Shore, with downtown skyline views over the open end and a walkable bar district next door.",
     bestFor: ["NFL", "college football"],
     atmosphere: {
-      vibe: "Terrible Towels everywhere; one of the NFL's most tradition-heavy crowds",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -217,7 +212,6 @@ export const NFL_VENUES = {
     summary: "Loud, purple, and right next to Camden Yards downtown, one of the easier NFL stadiums to reach on foot from a city core.",
     bestFor: ["NFL", "international soccer"],
     atmosphere: {
-      vibe: "Blue-collar intensity; the pregame 'Seven Nation Army' chant sets the tone",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -258,7 +252,6 @@ export const NFL_VENUES = {
     summary: "Riverfront Bengals home on the Ohio River, a short walk from downtown and The Banks entertainment district.",
     bestFor: ["NFL"],
     atmosphere: {
-      vibe: "Who Dey energy that spiked in the playoff era and stayed",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -299,7 +292,6 @@ export const NFL_VENUES = {
     summary: "Lakefront Browns stadium on Lake Erie, walkable from downtown. Bring wind protection from October on.",
     bestFor: ["NFL"],
     atmosphere: {
-      vibe: "Dawg Pound loyalty through everything; the east end zone is its own culture",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -340,7 +332,6 @@ export const NFL_VENUES = {
     summary: "Jaguars home mid-transformation: the 'Stadium of the Future' renovation caps 2026 capacity around 42,500, and the team plays 2027 in Orlando before the rebuilt stadium opens in 2028.",
     bestFor: ["NFL", "college football"],
     atmosphere: {
-      vibe: "Sun-soaked and social, famous for its pools and party decks",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -381,7 +372,6 @@ export const NFL_VENUES = {
     summary: "Retractable-roof Texans home in the NRG Park complex south of downtown, with air-conditioned comfort and light-rail access.",
     bestFor: ["NFL", "rodeo", "international soccer"],
     atmosphere: {
-      vibe: "Comfortable big-event stadium; louder with the roof closed",
       noiseLevel: "High (roof closed)",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof"
@@ -422,7 +412,6 @@ export const NFL_VENUES = {
     summary: "Retractable-roof Colts home right in downtown Indy, arguably the most walkable NFL stadium in the country, connected to the convention-center skywalk system.",
     bestFor: ["NFL", "college basketball (Final Four)", "college football"],
     atmosphere: {
-      vibe: "Polished and welcoming; Indy does big events better than almost anyone",
       noiseLevel: "High (roof/window closed)",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof"
@@ -463,7 +452,6 @@ export const NFL_VENUES = {
     summary: "Titans stadium across the Cumberland River from Broadway, a walk over the pedestrian bridge from downtown honky-tonks. The new enclosed stadium next door opens in 2027, making 2026 the old building's final season.",
     bestFor: ["NFL", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "Nashville party energy spills across the river on gamedays",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -504,7 +492,6 @@ export const NFL_VENUES = {
     summary: "The loudest stadium in the NFL (Guinness-certified) and home of its best BBQ tailgating scene, in the Truman Sports Complex it shares with Kauffman Stadium.",
     bestFor: ["NFL"],
     atmosphere: {
-      vibe: "Sea of red, deafening on third downs: a bucket-list NFL crowd",
       noiseLevel: "Very high (record-setting)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -545,7 +532,6 @@ export const NFL_VENUES = {
     summary: "Broncos home just west of downtown Denver with Rocky Mountain views from the upper west side and light-rail service to the gates.",
     bestFor: ["NFL", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "Orange-clad and loud; the 'IN-COM-PLETE' chant and Mile High Magic are real",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -586,7 +572,6 @@ export const NFL_VENUES = {
     summary: "The black-domed Raiders home just off the Strip: climate-controlled, visiting-fan-heavy, and walkable from Mandalay Bay via a pedestrian bridge.",
     bestFor: ["NFL", "concerts", "college football"],
     atmosphere: {
-      vibe: "Half tourist destination, half Raider Nation; visiting fans often take over",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Indoor (dome)"
@@ -627,7 +612,6 @@ export const NFL_VENUES = {
     summary: "The NFL's $5B showpiece, with an indoor-outdoor canopy design, the double-sided Infinity Screen, and home to both the Rams and Chargers in Inglewood.",
     bestFor: ["NFL", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "Spectacular building, LA-casual crowd; energy varies wildly by opponent",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Open-air with canopy (feels indoor)"
@@ -668,7 +652,6 @@ export const NFL_VENUES = {
     summary: "Tech-forward 49ers home in Santa Clara (45 miles from San Francisco): sunny, open, and best reached by VTA light rail or Caltrain.",
     bestFor: ["NFL", "international soccer", "college football"],
     atmosphere: {
-      vibe: "Corporate-mellow most games, faithful-loud for rivals and playoffs",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -709,7 +692,6 @@ export const NFL_VENUES = {
     summary: "The 12s' cauldron just south of Pioneer Square, with engineered-loud roof overhangs, home to the Seahawks and Sounders, and fully walkable from downtown Seattle.",
     bestFor: ["NFL", "MLS", "NWSL", "concerts"],
     atmosphere: {
-      vibe: "Among the loudest in sports for NFL; Sounders matches bring marching supporters and constant song",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (roof covers ~70% of seats)"
@@ -750,7 +732,6 @@ export const NFL_VENUES = {
     summary: "Retractable-roof (and roll-out natural grass field) Cardinals home in Glendale's Westgate district, 20 minutes west of downtown Phoenix.",
     bestFor: ["NFL", "college football", "international soccer"],
     atmosphere: {
-      vibe: "Comfortable big-event venue; Cardinals crowds run mellow outside rivalry games",
       noiseLevel: "Medium-high (roof closed)",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof"
@@ -791,7 +772,6 @@ export const NFL_VENUES = {
     summary: "Jerry World: the Cowboys' colossal retractable-roof dome in Arlington with the iconic center-hung video board, a tourist attraction in its own right.",
     bestFor: ["NFL", "college football", "boxing", "international soccer"],
     atmosphere: {
-      vibe: "Grand spectacle; corporate lower bowl, rowdier up top and in standing 'Party Pass' areas",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof"
@@ -832,7 +812,6 @@ export const NFL_VENUES = {
     summary: "The Linc: Eagles home in the South Philly sports complex, subway-accessible, and carrying one of the NFL's most feared home-crowd reputations.",
     bestFor: ["NFL", "college football", "international soccer"],
     atmosphere: {
-      vibe: "Intense, hostile to visitors, and proud of it; wear neutral colors if unsure",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -873,7 +852,6 @@ export const NFL_VENUES = {
     summary: "Commanders home in Landover, MD, an aging building the team plans to leave for a new DC stadium at the RFK site (~2030), but Metro-accessible in the meantime.",
     bestFor: ["NFL"],
     atmosphere: {
-      vibe: "Rebuilding fanbase energy; big games bring heavy visiting-fan presence",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -914,7 +892,6 @@ export const NFL_VENUES = {
     summary: "The NFL's oldest stadium (1924, modernized 2003) on Chicago's lakefront museum campus, home of the Bears and Chicago Fire FC, with skyline views and lake wind in equal measure.",
     bestFor: ["NFL", "MLS", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "Old-school NFL tradition; Fire matches are relaxed and family-heavy by comparison",
       noiseLevel: "High (NFL)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -955,7 +932,6 @@ export const NFL_VENUES = {
     summary: "Indoor Lions home in downtown Detroit, built into a former Hudson's warehouse: loud, warm in winter, and steps from Comerica Park and the Fox Theatre district.",
     bestFor: ["NFL", "college basketball (tournaments)", "concerts"],
     atmosphere: {
-      vibe: "Reborn-fanbase loud; the post-2023 Lions crowd is a top-5 NFL atmosphere",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor (dome)"
@@ -996,7 +972,6 @@ export const NFL_VENUES = {
     summary: "The frozen tundra: pro football's most historic venue, surrounded by residential streets where locals rent their lawns for parking. A pilgrimage more than a game.",
     bestFor: ["NFL"],
     atmosphere: {
-      vibe: "Small-town reverence meets big-league noise; the Lambeau Leap end zones are sacred ground",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -1037,7 +1012,6 @@ export const NFL_VENUES = {
     summary: "The Vikings' glass-and-angles longship in downtown Minneapolis, with a fixed translucent roof, natural light, and light rail to the door.",
     bestFor: ["NFL", "college basketball (Final Four)", "concerts"],
     atmosphere: {
-      vibe: "Skol chants echo hard off the roof, making it one of the loudest indoor buildings in the league",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor (fixed translucent roof)"
@@ -1078,7 +1052,6 @@ export const NFL_VENUES = {
     summary: "The pinwheel-roof marvel downtown, home of the Falcons and Atlanta United, famous for fan-friendly concession prices and the halo video board.",
     bestFor: ["NFL", "MLS", "college football", "international soccer"],
     atmosphere: {
-      vibe: "Atlanta United matches are the loudest MLS environment in the country; Falcons games are solid if streaky",
       noiseLevel: "Very high (MLS) / High (NFL)",
       familyFriendly: true,
       indoorOutdoor: "Retractable roof (usually closed)"
@@ -1119,7 +1092,6 @@ export const NFL_VENUES = {
     summary: "Uptown Charlotte home of the Panthers and Charlotte FC, one of the few NFL stadiums truly inside a city core, walkable from most of Uptown.",
     bestFor: ["NFL", "MLS", "college football", "international soccer"],
     atmosphere: {
-      vibe: "Panthers Sundays are solid; Charlotte FC has built one of MLS's biggest crowds",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -1160,7 +1132,6 @@ export const NFL_VENUES = {
     summary: "The iconic dome in the New Orleans CBD: Saints football, Sugar Bowls, and Super Bowls, all a walk from the French Quarter.",
     bestFor: ["NFL", "college football", "concerts"],
     atmosphere: {
-      vibe: "The Who Dat crowd in a sealed dome is a genuinely deafening, joyful experience",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Indoor (dome)"
@@ -1201,7 +1172,6 @@ export const NFL_VENUES = {
     summary: "Buccaneers home with the famous 103-foot pirate ship in the north end zone that fires cannons after scores; also hosts USF football and major bowls.",
     bestFor: ["NFL", "college football", "international soccer"],
     atmosphere: {
-      vibe: "Relaxed Florida crowd that wakes up when the cannons do",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"

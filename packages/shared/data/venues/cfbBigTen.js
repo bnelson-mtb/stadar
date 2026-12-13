@@ -11,7 +11,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Illinois's colonnaded 1923 stadium honoring WWI dead, with Grange Grove tailgating out front and a program rebuilding its Saturday culture.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Steady Big Ten crowd that surges when the Illini are ranked",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -52,7 +51,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Indiana's limestone-clad home, long a basketball school's football venue, transformed by the Cignetti-era winning into a legitimate loud Saturday.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "New-era buzz; recent contention filled a historically mellow stadium",
       noiseLevel: "High (recent vintage)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -93,7 +91,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Iowa's 69,000-seat home, famous for The Wave to the children's hospital after the first quarter, pink visitor locker rooms, and hard-nosed Big Ten Saturdays.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Black-and-gold blue-collar loud; The Wave is the most heartwarming tradition in sports",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -134,7 +131,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Maryland's campus stadium inside the Beltway: Metro-accessible Big Ten football with DC's sports market around it.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Mellow by Big Ten standards; big-visitor days import the noise",
       noiseLevel: "Medium",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -175,7 +171,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "The Big House: the largest stadium in the Western Hemisphere (107,601), a sunken bowl where seven-figure crowds have watched Michigan since 1927.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Enormous and tradition-drenched; the winged helmets emerging under the banner never gets old",
       noiseLevel: "High (diffuse; the bowl spreads sound)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -216,7 +211,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Michigan State's 75,000-seat home on the Red Cedar River, with 'Zeke the Wonderdog,' the Sparty statue, and green-and-white Saturdays.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Big Ten standard-loud with a chip vs the school down the road",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -257,7 +251,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Minnesota's 2009-built campus stadium, a horseshoe open to the downtown skyline with light rail at the gates and 'Ski-U-Mah' on the walls.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Row the Boat culture made Saturdays fun again; cold-weather crowds are hardy",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -298,7 +291,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Nebraska's Sea of Red, sold out every game since 1962 (the longest streak in sports), making the stadium the state's third-largest city on Saturdays.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "The sellout-streak crowd applauds opponents off the field: famously loud AND famously sporting",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -339,7 +331,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Northwestern's brand-new $862M stadium, the most expensive college football venue ever built, opening October 2, 2026 vs Penn State; the Wildcats' first two 2026 home games stay at lakeside Martin Stadium.",
     bestFor: ["college football", "concerts"],
     atmosphere: {
-      vibe: "New-build intimacy at 35,000 (smallest in the Big Ten), designed for canopy-trapped noise",
       noiseLevel: "High (by design)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (canopy over most seats)"
@@ -380,7 +371,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "The Horseshoe: Ohio State's 102,000-seat icon on the Olentangy, where Script Ohio and the i-dotting are the most famous band tradition in sports.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Scarlet-obsessed at scale; the program IS the state's civic religion",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -421,7 +411,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Oregon's 54,000-seat pressure cooker across the Willamette, pound-for-pound the loudest stadium in the country, reached by a footbridge walk through the trees.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "'It never rains at Autzen.' Deafening beyond its size, with Nike-era spectacle everywhere",
       noiseLevel: "Very high (loudest per-capita in CFB)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -462,7 +451,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Penn State's 106,000-seat White Out machine in Happy Valley, mid-renovation (through 2027) but still hosting the sport's best single visual: a night White Out.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "White Out nights are a religious experience; regular Saturdays are merely enormous",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -503,7 +491,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Purdue's home since 1924, with the Boilermaker Special locomotive, the World's Largest Drum, and a program that lives for ranked-team upsets.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Spoilermaker energy: modest crowds that become giant-killers when a top-5 team visits",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -544,7 +531,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Rutgers' home on the Raritan, where the Birthplace of College Football (1869) plays on next door to where the first game happened.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Jersey-proud and growing with the program's respectability",
       noiseLevel: "Medium-high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -585,7 +571,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "The most beautiful setting in American sports: UCLA's home in the Arroyo Seco with the San Gabriels behind the north rim and a century of Rose Bowl Game history.",
     bestFor: ["college football", "international soccer", "concerts"],
     atmosphere: {
-      vibe: "UCLA Saturdays are mellow; the Rose Bowl Game and big soccer friendlies fill it properly",
       noiseLevel: "Medium (UCLA) / High (bowl game)",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -626,7 +611,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "USC's home and a two-time (soon three-time) Olympic stadium, with the peristyle arches, the Olympic torch, and a century of history in Exposition Park.",
     bestFor: ["college football", "Olympics 2028 events"],
     atmosphere: {
-      vibe: "Trojan pageantry: Traveler the horse charging after scores under the peristyle",
       noiseLevel: "High",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
@@ -667,7 +651,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Washington's lakeside cathedral: cantilevered roofs trap the noise, Lake Washington sits behind the east end, and sailgating (arriving by boat) is a real thing.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "The roofs make 70,000 sound like 100,000, a top-tier West Coast environment",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor (roofs over sidelines)"
@@ -708,7 +691,6 @@ export const CFB_BIG_TEN_VENUES = {
     summary: "Wisconsin's 1917-vintage home on a Civil War training ground, where 'Jump Around' between the third and fourth quarters literally shakes the structure.",
     bestFor: ["college football"],
     atmosphere: {
-      vibe: "Beer-and-brats joy: the Big Ten's best party crowd, and the Fifth Quarter band show afterward",
       noiseLevel: "Very high",
       familyFriendly: true,
       indoorOutdoor: "Outdoor"
